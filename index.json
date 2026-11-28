@@ -13700,13 +13700,13 @@
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.en.comix",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-0/tachiyomi-en.comix-v1.6.66.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c1e6cd1/tachiyomi-en.comix-v1.6.67.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/en/comix/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-0/tachiyomi-en.comix-v1.6.66.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c1e6cd1/tachiyomi-en.comix-v1.6.67.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106066",
-        "versionName": "1.6.66",
+        "versionCode": "106067",
+        "versionName": "1.6.67",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -15657,19 +15657,25 @@
         "name": "HotComics",
         "packageName": "eu.kanade.tachiyomi.extension.en.hotcomics",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-0/tachiyomi-en.hotcomics-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/en/hotcomics/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-0/tachiyomi-en.hotcomics-v1.6.4.jar"
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c1e6cd1/tachiyomi-en.hotcomics-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/all/hotcomics/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c1e6cd1/tachiyomi-en.hotcomics-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "6335003343669033128",
             "name": "HotComics",
             "language": "en",
+            "homeUrl": "https://hotcomics.io"
+          },
+          {
+            "id": "3150636141091232483",
+            "name": "HotComics",
+            "language": "de",
             "homeUrl": "https://hotcomics.io"
           }
         ]
@@ -27850,6 +27856,27 @@
         ]
       },
       {
+        "name": "Read Hindi Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.hi.readhindimanga",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c1e6cd1/tachiyomi-hi.readhindimanga-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/hi/readhindimanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c1e6cd1/tachiyomi-hi.readhindimanga-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8535254632879099687",
+            "name": "Read Hindi Manga",
+            "language": "hi",
+            "homeUrl": "https://readhindimanga.app"
+          }
+        ]
+      },
+      {
         "name": "Luvyaa",
         "packageName": "eu.kanade.tachiyomi.extension.id.Luvyaa",
         "resources": {
@@ -28084,20 +28111,25 @@
         "name": "Comicaso",
         "packageName": "eu.kanade.tachiyomi.extension.id.comicaso",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-2/tachiyomi-id.comicaso-v1.6.6.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c1e6cd1/tachiyomi-id.comicaso-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/id/comicaso/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-2/tachiyomi-id.comicaso-v1.6.6.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c1e6cd1/tachiyomi-id.comicaso-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "1390978553596884683",
             "name": "Comicaso",
             "language": "id",
-            "homeUrl": "https://comicaso.site"
+            "homeUrl": "https://comicaso.co",
+            "mirrorUrls": [
+              "https://comicaso.co",
+              "https://comicaso.cc",
+              "https://comicaso.one"
+            ]
           }
         ]
       },
@@ -29789,20 +29821,20 @@
         "name": "Soul Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.soulscans",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/03bde5f/tachiyomi-id.soulscans-v1.6.7.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c1e6cd1/tachiyomi-id.soulscans-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/id/soulscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/03bde5f/tachiyomi-id.soulscans-v1.6.7.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c1e6cd1/tachiyomi-id.soulscans-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "8061354444776372735",
             "name": "Soul Scans",
             "language": "id",
-            "homeUrl": "https://v1.soulscans.asia"
+            "homeUrl": "https://s2.soulscans.fit"
           }
         ]
       },
