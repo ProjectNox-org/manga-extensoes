@@ -7791,12 +7791,12 @@
   },
   "eu.kanade.tachiyomi.extension.es.catharsisworld": {
     "apk": {
-      "name": "tachiyomi-es.catharsisworld-v1.6.12.apk",
-      "sha256": "f80e6af920350a2500f29aa027fcab5edd29887b7c81295b96a4b71c0dc5a9f0"
+      "name": "tachiyomi-es.catharsisworld-v1.6.13.apk",
+      "sha256": "e34e7b0859659034c93aedac28f03b47779deb6517d15e58a7936f414115ad2b"
     },
     "jar": {
-      "name": "tachiyomi-es.catharsisworld-v1.6.12.jar",
-      "sha256": "40ca1386d127e7cd1c58ef05c16ebab384982ce34d04eef9d30a7a6525de2d23"
+      "name": "tachiyomi-es.catharsisworld-v1.6.13.jar",
+      "sha256": "147b1b8458036cbe7b575ff658ea33386fd8bde6df8eaa70ff64b02216460343"
     }
   },
   "eu.kanade.tachiyomi.extension.es.catmanhwas": {

@@ -23888,13 +23888,13 @@
         "name": "Catharsis World",
         "packageName": "eu.kanade.tachiyomi.extension.es.catharsisworld",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/63e01ec/tachiyomi-es.catharsisworld-v1.6.12.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/b7ea2ec/tachiyomi-es.catharsisworld-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/es/catharsisworld/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/63e01ec/tachiyomi-es.catharsisworld-v1.6.12.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/b7ea2ec/tachiyomi-es.catharsisworld-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
