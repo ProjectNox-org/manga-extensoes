@@ -12851,12 +12851,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.baozinho": {
     "apk": {
-      "name": "tachiyomi-pt.baozinho-v1.6.4.apk",
-      "sha256": "df7131d087d0b8e305cfa1232288c55cfc73f7d970f8e60bb7347b8791349f3d"
+      "name": "tachiyomi-pt.baozinho-v1.6.5.apk",
+      "sha256": "2fc3852f561a6523d07f9e7f6ff5adbfc4bc731d4507d017c2ca54751ee41784"
     },
     "jar": {
-      "name": "tachiyomi-pt.baozinho-v1.6.4.jar",
-      "sha256": "489791daedb2778aad61e5fdd6c18de25f31672d4598ebb3b27375d1ac8c8269"
+      "name": "tachiyomi-pt.baozinho-v1.6.5.jar",
+      "sha256": "b54fda6b38c79898f69b04cbae0cfa4f2453b26c59190f88a4b51b21b19f04fd"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.bendezomnihero": {
