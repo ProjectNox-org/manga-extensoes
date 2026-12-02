@@ -12008,13 +12008,13 @@
         "name": "MangaTek",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangatek",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/63e01ec/tachiyomi-ar.mangatek-v1.6.15.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/8cab463/tachiyomi-ar.mangatek-v1.6.16.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/ar/mangatek/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/63e01ec/tachiyomi-ar.mangatek-v1.6.15.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/8cab463/tachiyomi-ar.mangatek-v1.6.16.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106015",
-        "versionName": "1.6.15",
+        "versionCode": "106016",
+        "versionName": "1.6.16",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -12344,13 +12344,13 @@
         "name": "Team X",
         "packageName": "eu.kanade.tachiyomi.extension.ar.teamx",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-0/tachiyomi-ar.teamx-v1.6.36.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/8cab463/tachiyomi-ar.teamx-v1.6.37.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/ar/teamx/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-0/tachiyomi-ar.teamx-v1.6.36.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/8cab463/tachiyomi-ar.teamx-v1.6.37.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106036",
-        "versionName": "1.6.36",
+        "versionCode": "106037",
+        "versionName": "1.6.37",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -30367,13 +30367,13 @@
         "name": "Softkomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.softkomik",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/63e01ec/tachiyomi-id.softkomik-v1.6.7.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/8cab463/tachiyomi-id.softkomik-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/id/softkomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/63e01ec/tachiyomi-id.softkomik-v1.6.7.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/8cab463/tachiyomi-id.softkomik-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -30383,7 +30383,7 @@
             "homeUrl": "https://softkomik.app",
             "mirrorUrls": [
               "https://softkomik.app",
-              "https://softkomik.online"
+              "https://v2.softkomik.online"
             ]
           }
         ]
@@ -37690,13 +37690,13 @@
         "name": "Taiy\u014d",
         "packageName": "eu.kanade.tachiyomi.extension.pt.taiyo",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-3/tachiyomi-pt.taiyo-v1.6.2.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/8cab463/tachiyomi-pt.taiyo-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/taiyo/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-3/tachiyomi-pt.taiyo-v1.6.2.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/8cab463/tachiyomi-pt.taiyo-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
