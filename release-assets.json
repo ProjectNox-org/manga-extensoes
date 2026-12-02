@@ -16651,12 +16651,12 @@
   },
   "eu.kanade.tachiyomi.extension.vi.moetruyen": {
     "apk": {
-      "name": "tachiyomi-vi.moetruyen-v1.6.24.apk",
-      "sha256": "c8cb313489259dd65bba92c23e8810ed4bc5220eec717bd2c4481c46ee0eb3ca"
+      "name": "tachiyomi-vi.moetruyen-v1.6.25.apk",
+      "sha256": "d1e7902942d6cd50a03f624007ef266eb8b40e3ce6432c82861bae0af57bdd3a"
     },
     "jar": {
-      "name": "tachiyomi-vi.moetruyen-v1.6.24.jar",
-      "sha256": "5cd473055b960a8533aec3ac0b762ae60678b6782ee45a338557e5e74c031768"
+      "name": "tachiyomi-vi.moetruyen-v1.6.25.jar",
+      "sha256": "b13e0263ce25413e7e62febc4e6149a42033db3ba1c226533aa994bd574df9d1"
     }
   },
   "eu.kanade.tachiyomi.extension.vi.moetruyensuicao": {
@@ -17041,12 +17041,12 @@
   },
   "eu.kanade.tachiyomi.extension.vi.tuitruyen": {
     "apk": {
-      "name": "tachiyomi-vi.tuitruyen-v1.6.8.apk",
-      "sha256": "b205e09cd71459bf5d114aef1fc3679530e520e64a655331f4ec2959dc9afffe"
+      "name": "tachiyomi-vi.tuitruyen-v1.6.9.apk",
+      "sha256": "f5c625082db810043f7c1a2516339fd9ad0a24467d46fd97505c57ef63b1fe82"
     },
     "jar": {
-      "name": "tachiyomi-vi.tuitruyen-v1.6.8.jar",
-      "sha256": "7c90f48e5d8318829b09db5beda284d5a47b3396223c8e09267da73848040ddd"
+      "name": "tachiyomi-vi.tuitruyen-v1.6.9.jar",
+      "sha256": "191855691b8efbe0033d82eb3d42f0d960d5901e5dfb511c91a6a832dd21fc6d"
     }
   },
   "eu.kanade.tachiyomi.extension.vi.tulinhtruyen": {
