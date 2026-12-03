@@ -26457,13 +26457,13 @@
         "name": "Ritto",
         "packageName": "eu.kanade.tachiyomi.extension.es.ritto",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-1/tachiyomi-es.ritto-v1.6.2.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/3b217da/tachiyomi-es.ritto-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/es/ritto/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-1/tachiyomi-es.ritto-v1.6.2.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/3b217da/tachiyomi-es.ritto-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -42172,6 +42172,27 @@
         ]
       },
       {
+        "name": "Ariverse",
+        "packageName": "eu.kanade.tachiyomi.extension.vi.ariverse",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/3b217da/tachiyomi-vi.ariverse-v1.6.55.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/vi/ariverse/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/3b217da/tachiyomi-vi.ariverse-v1.6.55.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106055",
+        "versionName": "1.6.55",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4480433466073326866",
+            "name": "Ariverse",
+            "language": "vi",
+            "homeUrl": "https://arigl.xyz"
+          }
+        ]
+      },
+      {
         "name": "CoTruyenDay",
         "packageName": "eu.kanade.tachiyomi.extension.vi.cotruyenday",
         "resources": {
@@ -42242,20 +42263,20 @@
         "name": "DamCoNuong",
         "packageName": "eu.kanade.tachiyomi.extension.vi.damconuong",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-3/tachiyomi-vi.damconuong-v1.6.23.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/3b217da/tachiyomi-vi.damconuong-v1.6.24.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/vi/damconuong/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-3/tachiyomi-vi.damconuong-v1.6.23.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/3b217da/tachiyomi-vi.damconuong-v1.6.24.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106023",
-        "versionName": "1.6.23",
+        "versionCode": "106024",
+        "versionName": "1.6.24",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "2680345917627448572",
             "name": "DamCoNuong",
             "language": "vi",
-            "homeUrl": "https://damconuong.help"
+            "homeUrl": "https://damconuong.cafe"
           }
         ]
       },
@@ -42410,13 +42431,13 @@
         "name": "Goc Truyen Tranh Vui",
         "packageName": "eu.kanade.tachiyomi.extension.vi.goctruyentranhvui",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/63e01ec/tachiyomi-vi.goctruyentranhvui-v1.6.20.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/3b217da/tachiyomi-vi.goctruyentranhvui-v1.6.21.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/vi/goctruyentranhvui/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/63e01ec/tachiyomi-vi.goctruyentranhvui-v1.6.20.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/3b217da/tachiyomi-vi.goctruyentranhvui-v1.6.21.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106020",
-        "versionName": "1.6.20",
+        "versionCode": "106021",
+        "versionName": "1.6.21",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -42634,6 +42655,27 @@
             "name": "KhoManhwa",
             "language": "vi",
             "homeUrl": "https://khomanhwa.com"
+          }
+        ]
+      },
+      {
+        "name": "KhoTruyen",
+        "packageName": "eu.kanade.tachiyomi.extension.vi.khotruyen",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/3b217da/tachiyomi-vi.khotruyen-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/vi/khotruyen/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/3b217da/tachiyomi-vi.khotruyen-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2875382840805308911",
+            "name": "KhoTruyen",
+            "language": "vi",
+            "homeUrl": "https://khotruyen.site"
           }
         ]
       },
