@@ -29630,27 +29630,6 @@
         ]
       },
       {
-        "name": "Mushinook",
-        "packageName": "eu.kanade.tachiyomi.extension.id.mangakuri",
-        "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/b2acef8/tachiyomi-id.mangakuri-v1.6.43.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/id/mangakuri/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/b2acef8/tachiyomi-id.mangakuri-v1.6.43.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106043",
-        "versionName": "1.6.43",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "8634079728231059906",
-            "name": "Mushinook",
-            "language": "id",
-            "homeUrl": "https://mushinook.org"
-          }
-        ]
-      },
-      {
         "name": "Mangalay",
         "packageName": "eu.kanade.tachiyomi.extension.id.mangalay",
         "resources": {
@@ -37604,27 +37583,6 @@
             "name": "Yomu Comics",
             "language": "pt-BR",
             "homeUrl": "https://yomu.com.br"
-          }
-        ]
-      },
-      {
-        "name": "Starlight Scan",
-        "packageName": "eu.kanade.tachiyomi.extension.pt.starlightscan",
-        "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-3/tachiyomi-pt.starlightscan-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/lib-multisrc/mangathemesia/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-3/tachiyomi-pt.starlightscan-v1.6.4.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "7977736050206547443",
-            "name": "Starlight Scan",
-            "language": "pt-BR",
-            "homeUrl": "https://starligthscan.com"
           }
         ]
       },

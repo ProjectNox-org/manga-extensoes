@@ -10299,16 +10299,6 @@
       "sha256": "778f797479d80b987f5aca52f3cc94355925a1fc04e984ef90a60f49eaa0e83e"
     }
   },
-  "eu.kanade.tachiyomi.extension.id.mangakuri": {
-    "apk": {
-      "name": "tachiyomi-id.mangakuri-v1.6.43.apk",
-      "sha256": "ec3cd53c09fb8212361a28c36b14172b5e0533182e725dc1e616f64763e801eb"
-    },
-    "jar": {
-      "name": "tachiyomi-id.mangakuri-v1.6.43.jar",
-      "sha256": "f61b6cdaff4255361f7c34d61c0d859e3cf0c3ba1322a83656d3b6ccd66e7623"
-    }
-  },
   "eu.kanade.tachiyomi.extension.id.mangalay": {
     "apk": {
       "name": "tachiyomi-id.mangalay-v1.6.2.apk",
@@ -14067,16 +14057,6 @@
     "jar": {
       "name": "tachiyomi-pt.sssscanlator-v1.6.62.jar",
       "sha256": "1b18d1694def9c47d31f0e61d618e1d95e94e888b90cf7e6ae64e1e5ad30ac47"
-    }
-  },
-  "eu.kanade.tachiyomi.extension.pt.starlightscan": {
-    "apk": {
-      "name": "tachiyomi-pt.starlightscan-v1.6.4.apk",
-      "sha256": "27e31895e79e1d43d7982dae5dddd70f31dd57eec06d5f7698719f01b0a2c4cd"
-    },
-    "jar": {
-      "name": "tachiyomi-pt.starlightscan-v1.6.4.jar",
-      "sha256": "a4ba5213c9cfa45f08831091100bfa0f5b786ae2498b0a451f9d0fe761f68845"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.sukimangas": {
