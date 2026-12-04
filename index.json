@@ -34944,13 +34944,13 @@
         "name": "Argos Scan",
         "packageName": "eu.kanade.tachiyomi.extension.pt.argosscan",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-2/tachiyomi-pt.argosscan-v1.6.31.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c4d37dc/tachiyomi-pt.argosscan-v1.6.32.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/argosscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-2/tachiyomi-pt.argosscan-v1.6.31.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c4d37dc/tachiyomi-pt.argosscan-v1.6.32.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106031",
-        "versionName": "1.6.31",
+        "versionCode": "106032",
+        "versionName": "1.6.32",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {

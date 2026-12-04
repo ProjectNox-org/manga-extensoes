@@ -12801,12 +12801,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.argosscan": {
     "apk": {
-      "name": "tachiyomi-pt.argosscan-v1.6.31.apk",
-      "sha256": "b178aad1f40bfaf4f831210b8c075406abca433bd607047be152dd2eaac5f6d7"
+      "name": "tachiyomi-pt.argosscan-v1.6.32.apk",
+      "sha256": "f81814c71105e89ebff912810704bd80c0845c26aa67758312c437ba178a4702"
     },
     "jar": {
-      "name": "tachiyomi-pt.argosscan-v1.6.31.jar",
-      "sha256": "259314970d4e0740a0d905d0a0e2b89f8fc1c5b7a734b3a00128fb4ff35db96d"
+      "name": "tachiyomi-pt.argosscan-v1.6.32.jar",
+      "sha256": "9eded2593f8752de0c57c5ce5112411518bd94d58111cd51573f0a33d0ec8d58"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.arthurscan": {
