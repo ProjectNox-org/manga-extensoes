@@ -961,12 +961,12 @@
   },
   "eu.kanade.tachiyomi.extension.all.lunaranime": {
     "apk": {
-      "name": "tachiyomi-all.lunaranime-v1.6.15.apk",
-      "sha256": "ae6b843a084326b541ff9f10ec00a973217cd9febc803f639b38d1ffa78e9523"
+      "name": "tachiyomi-all.lunaranime-v1.6.16.apk",
+      "sha256": "4c558a56b0fb234c2d046fac832b520d55dcd52078b4e9e59d39113cfe4a6e87"
     },
     "jar": {
-      "name": "tachiyomi-all.lunaranime-v1.6.15.jar",
-      "sha256": "4604ac9033b218d4a8b841410dc31c5df8a175e01aee61954a4a8cafebb32122"
+      "name": "tachiyomi-all.lunaranime-v1.6.16.jar",
+      "sha256": "27f6f6c39b7f99dee3327aad2b2ea3aecc311d19d608572e7a159eb902f037ca"
     }
   },
   "eu.kanade.tachiyomi.extension.all.luscious": {
