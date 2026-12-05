@@ -2621,12 +2621,12 @@
   },
   "eu.kanade.tachiyomi.extension.ar.teamx": {
     "apk": {
-      "name": "tachiyomi-ar.teamx-v1.6.37.apk",
-      "sha256": "61982e4eb8853607fd3f7ecc7c8d49e8660505cb57c9f0aa8302c7658a5bd2ae"
+      "name": "tachiyomi-ar.teamx-v1.6.38.apk",
+      "sha256": "392913ba188da27f93083c5717c4732a885a647153b0ba0fcb9d37c53df9cc9c"
     },
     "jar": {
-      "name": "tachiyomi-ar.teamx-v1.6.37.jar",
-      "sha256": "8b4d2d13bd9fba5da84d664a58e967e2050afd0dbb5080d6487cdd4f54f2fd8c"
+      "name": "tachiyomi-ar.teamx-v1.6.38.jar",
+      "sha256": "a8692e951199e3ef1aeb3d0f991c9eb5430c7e425b790d9649519f916eed864e"
     }
   },
   "eu.kanade.tachiyomi.extension.ar.xsanomanga": {
@@ -3311,12 +3311,12 @@
   },
   "eu.kanade.tachiyomi.extension.en.comix": {
     "apk": {
-      "name": "tachiyomi-en.comix-v1.6.69.apk",
-      "sha256": "4c098112991e0046c561a0cb14ca3e7c447e4e591ddaccde92cc1da1ae25b139"
+      "name": "tachiyomi-en.comix-v1.6.70.apk",
+      "sha256": "0df9dcabbe48af4882e29fe26dbd8c1fed36a09e6a37087717e56995a6ed3448"
     },
     "jar": {
-      "name": "tachiyomi-en.comix-v1.6.69.jar",
-      "sha256": "0abe89b739d80c78650bddd78509b88ba0602e92793072d3e12ae098d2307360"
+      "name": "tachiyomi-en.comix-v1.6.70.jar",
+      "sha256": "9005a624be1839524e7d092bf72110441f9a21dd94549f164cf29ae3f4778da7"
     }
   },
   "eu.kanade.tachiyomi.extension.en.comizy": {
@@ -15641,12 +15641,12 @@
   },
   "eu.kanade.tachiyomi.extension.tr.mangatr": {
     "apk": {
-      "name": "tachiyomi-tr.mangatr-v1.6.28.apk",
-      "sha256": "f05f046cf78a8fa7263d76016997941849a853af7c7bc99c9f17360f389f5cb0"
+      "name": "tachiyomi-tr.mangatr-v1.6.29.apk",
+      "sha256": "a064afb819b4142b694f5a894d4b8f63f735785e6d1bf6367f9b3a27178a0129"
     },
     "jar": {
-      "name": "tachiyomi-tr.mangatr-v1.6.28.jar",
-      "sha256": "df037ccd530a98bd9710bf81277a9e81b53d3a62f14c82a4239f77453afa4f46"
+      "name": "tachiyomi-tr.mangatr-v1.6.29.jar",
+      "sha256": "082e9cf25604778c3b6abfb45dfa1b1236633022136b3db43237cb493feca7b6"
     }
   },
   "eu.kanade.tachiyomi.extension.tr.mangawow": {
