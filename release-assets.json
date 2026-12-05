@@ -13921,12 +13921,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.portalyaoi": {
     "apk": {
-      "name": "tachiyomi-pt.portalyaoi-v1.6.69.apk",
-      "sha256": "f2122a36f3d6feb6cee1936c63ff8f3911e5d44eeb95cc789999356b9c2e5503"
+      "name": "tachiyomi-pt.portalyaoi-v1.6.70.apk",
+      "sha256": "61e67875388d2a50eb584062afb7d4a12548e0fd9333f9ba3985d4a2d4371891"
     },
     "jar": {
-      "name": "tachiyomi-pt.portalyaoi-v1.6.69.jar",
-      "sha256": "e2bd53818c707905ca3e4b8e9ca2f3e890df58d0eb9744ec4f00454f85cc4d66"
+      "name": "tachiyomi-pt.portalyaoi-v1.6.70.jar",
+      "sha256": "b9f31723a621b145933e0690ef9deb05c3ddc079d3218ba0c6c9bfbf163bfeec"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.quadrinhosdesexo": {
