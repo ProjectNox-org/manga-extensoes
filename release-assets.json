@@ -13521,12 +13521,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.mangadash": {
     "apk": {
-      "name": "tachiyomi-pt.mangadash-v1.6.4.apk",
-      "sha256": "e8d65cf7861c2d4ac003732e3b976843aae23740656f30a4a780f79d7050bf48"
+      "name": "tachiyomi-pt.mangadash-v1.6.5.apk",
+      "sha256": "daf6f0d84cf21f70df53a3aaa49e24589e2a3cdfdc502b2beb3daf5540ce0fd8"
     },
     "jar": {
-      "name": "tachiyomi-pt.mangadash-v1.6.4.jar",
-      "sha256": "68f95fd3aadc249f87e7e65c9168ba35982dc8dd6b52f95aa4702c914de1a15d"
+      "name": "tachiyomi-pt.mangadash-v1.6.5.jar",
+      "sha256": "e4fc630e6d0f10aa934067050853411d846346a7417839fa1a934f2ec5643eb7"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.mangaflix": {
