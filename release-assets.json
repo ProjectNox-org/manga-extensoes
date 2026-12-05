@@ -17371,12 +17371,12 @@
   },
   "eu.kanade.tachiyomi.extension.zh.guazimanhua": {
     "apk": {
-      "name": "tachiyomi-zh.guazimanhua-v1.6.8.apk",
-      "sha256": "7315f9e5821dd525ceff4f3b982ba993822cc64d4159cfe4ea57362147122bec"
+      "name": "tachiyomi-zh.guazimanhua-v1.6.9.apk",
+      "sha256": "3c290fd2540d50116311aa01318f7c36d66f464805ce38425ca4e2e4d5d5abc9"
     },
     "jar": {
-      "name": "tachiyomi-zh.guazimanhua-v1.6.8.jar",
-      "sha256": "75925b962abd42b9dfa6b89434ec377dc72e88ab60a7c16a45cf6fd667284b9d"
+      "name": "tachiyomi-zh.guazimanhua-v1.6.9.jar",
+      "sha256": "e57cfa3e6a7f79aaf11a61208025c7928925c4a044cb0299b69c7d1be1add999"
     }
   },
   "eu.kanade.tachiyomi.extension.zh.hanabimanga": {
