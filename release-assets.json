@@ -13301,12 +13301,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.hipertoon": {
     "apk": {
-      "name": "tachiyomi-pt.hipertoon-v1.6.12.apk",
-      "sha256": "eb0912115504e5f3106acfb2ae2dfc67dde5921d44ad83bcf4457da3b1a8dce0"
+      "name": "tachiyomi-pt.hipertoon-v1.6.13.apk",
+      "sha256": "4bcf46ff203fdddf3f3d5e956d965bf32ecf745230eb1c268068705bf40a5b68"
     },
     "jar": {
-      "name": "tachiyomi-pt.hipertoon-v1.6.12.jar",
-      "sha256": "59f7f1828ac8c02333cec891e1462526de9692d9baa85c2122badf5a3c9ead4f"
+      "name": "tachiyomi-pt.hipertoon-v1.6.13.jar",
+      "sha256": "b633baca51704d593a6704a2b703075e1300b678a16c8b803d39b4b2b53eef52"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.horahentai": {
