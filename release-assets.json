@@ -12779,6 +12779,16 @@
       "sha256": "0be45f9b7b89659a898710fc3d0ba342a3d2a77d90b78829571d9b1ed9778047"
     }
   },
+  "eu.kanade.tachiyomi.extension.pt.anycomic": {
+    "apk": {
+      "name": "tachiyomi-pt.anycomic-v1.6.1.apk",
+      "sha256": "9e5836e25ae05eac555ac1a7bfb776ecfb38c4309a579633047758d6ad6d15c2"
+    },
+    "jar": {
+      "name": "tachiyomi-pt.anycomic-v1.6.1.jar",
+      "sha256": "92853c36e95e3e189fa2a22e4ce89733485eed602ed05b675950873ddfd1a26a"
+    }
+  },
   "eu.kanade.tachiyomi.extension.pt.apecomics": {
     "apk": {
       "name": "tachiyomi-pt.apecomics-v1.6.1.apk",

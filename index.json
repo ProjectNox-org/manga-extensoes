@@ -34899,6 +34899,27 @@
         ]
       },
       {
+        "name": "AnyComic",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.anycomic",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/33a56d0/tachiyomi-pt.anycomic-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/anycomic/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/33a56d0/tachiyomi-pt.anycomic-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7017782823380105954",
+            "name": "AnyComic",
+            "language": "pt-BR",
+            "homeUrl": "https://anycomic.com.br"
+          }
+        ]
+      },
+      {
         "name": "Capitoons",
         "packageName": "eu.kanade.tachiyomi.extension.pt.apecomics",
         "resources": {
