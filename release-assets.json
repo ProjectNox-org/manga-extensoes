@@ -12831,12 +12831,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.astratoons": {
     "apk": {
-      "name": "tachiyomi-pt.astratoons-v1.6.3.apk",
-      "sha256": "2424d6bc20573e0c81eac67b362b3c332b4889745701818c2bc6993ea5e64d2a"
+      "name": "tachiyomi-pt.astratoons-v1.6.4.apk",
+      "sha256": "9b990c55a63b914603eea232cf9a4755bf44f7d8f9c4a326dbfaaf50b26b8e0b"
     },
     "jar": {
-      "name": "tachiyomi-pt.astratoons-v1.6.3.jar",
-      "sha256": "5cd4e1b07e8cd287f543b6cb18e78c4b877b9a1ac1a72692e27ab170354bc5cf"
+      "name": "tachiyomi-pt.astratoons-v1.6.4.jar",
+      "sha256": "07a6624c7237f04beaf8bb67b4262ce5cb2caf766855d621b6d5d4ce8213fd77"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.auratoons": {

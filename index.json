@@ -35007,20 +35007,20 @@
         "name": "Astratoons",
         "packageName": "eu.kanade.tachiyomi.extension.pt.astratoons",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-2/tachiyomi-pt.astratoons-v1.6.3.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/6cefe60/tachiyomi-pt.astratoons-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/astratoons/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/9eb0484-2/tachiyomi-pt.astratoons-v1.6.3.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/6cefe60/tachiyomi-pt.astratoons-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "551908063793499841",
             "name": "Astratoons",
             "language": "pt-BR",
-            "homeUrl": "https://new.astratoons.com"
+            "homeUrl": "https://astratoons.com"
           }
         ]
       },
