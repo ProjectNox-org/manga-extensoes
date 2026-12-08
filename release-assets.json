@@ -13949,6 +13949,16 @@
       "sha256": "39ebbeba49a1cf9d30b39c406f6fb53d4b97692970e1a678e96e7c91a494dcfa"
     }
   },
+  "eu.kanade.tachiyomi.extension.pt.randomscan": {
+    "apk": {
+      "name": "tachiyomi-pt.randomscan-v1.6.4.apk",
+      "sha256": "b02cc636d260f49a6d6861dcbaee5d7ec067f749c630ae0fb2773e738691df0a"
+    },
+    "jar": {
+      "name": "tachiyomi-pt.randomscan-v1.6.4.jar",
+      "sha256": "86a0a3a6f1e7355098853583db72be31b6c4de5d77b986ae553e4c2988728b53"
+    }
+  },
   "eu.kanade.tachiyomi.extension.pt.reinomanga": {
     "apk": {
       "name": "tachiyomi-pt.reinomanga-v1.6.1.apk",

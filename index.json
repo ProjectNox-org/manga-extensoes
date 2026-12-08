@@ -37356,6 +37356,27 @@
         ]
       },
       {
+        "name": "Lura Toon",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.randomscan",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/0411a74/tachiyomi-pt.randomscan-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/randomscan/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/0411a74/tachiyomi-pt.randomscan-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1108163814448330624",
+            "name": "Lura Toon",
+            "language": "pt-BR",
+            "homeUrl": "https://luratoons.net"
+          }
+        ]
+      },
+      {
         "name": "Reino Manga",
         "packageName": "eu.kanade.tachiyomi.extension.pt.reinomanga",
         "resources": {
