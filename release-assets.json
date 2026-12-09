@@ -13001,12 +13001,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.corujatoon": {
     "apk": {
-      "name": "tachiyomi-pt.corujatoon-v1.6.2.apk",
-      "sha256": "c9c5a8e25cc2086da3902c8f4ba6818943985a0275a2fa6e63bc87f4cc4a93d8"
+      "name": "tachiyomi-pt.corujatoon-v1.6.3.apk",
+      "sha256": "bb6c9f09f71b5c5faade6cc3b66229686a46e90f43f1e294dee88c51dc9ea6c5"
     },
     "jar": {
-      "name": "tachiyomi-pt.corujatoon-v1.6.2.jar",
-      "sha256": "90427f7e7a51642e46bb7850a30bad205ff84b5e51ae11d891e9653c3a4da3c7"
+      "name": "tachiyomi-pt.corujatoon-v1.6.3.jar",
+      "sha256": "d762bf72176002b7cb4839abc1b09c03439e8eb453376d798f25550fdd1e25fd"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.covenscan": {
