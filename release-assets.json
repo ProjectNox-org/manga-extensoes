@@ -13551,12 +13551,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.mangaflix": {
     "apk": {
-      "name": "tachiyomi-pt.mangaflix-v1.6.3.apk",
-      "sha256": "1cb554bc1ebeceda53bbb02881fa32a60ac8551051e623a17e38a670187bf0b3"
+      "name": "tachiyomi-pt.mangaflix-v1.6.4.apk",
+      "sha256": "4701f31f8841936c75e9419b82d3fdf644d14a4a2f01cbd0ed0de39b97c252d3"
     },
     "jar": {
-      "name": "tachiyomi-pt.mangaflix-v1.6.3.jar",
-      "sha256": "7c098abdfbe421c489ed054cbd1c1effada4296c80823054f4cfc2e24e38a9f7"
+      "name": "tachiyomi-pt.mangaflix-v1.6.4.jar",
+      "sha256": "d8d86e8e6c9423411cc66f59d6350fb4136ea56f6a76b84e7b893ac279f410da"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.mangalivre": {
