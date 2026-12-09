@@ -41274,6 +41274,27 @@
         ]
       },
       {
+        "name": "Nona Fansub",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.nonafansub",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/d763f8a/tachiyomi-tr.nonafansub-v1.6.60.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/tr/nonafansub/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/d763f8a/tachiyomi-tr.nonafansub-v1.6.60.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106060",
+        "versionName": "1.6.60",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6950657126825357964",
+            "name": "Nona Fansub",
+            "language": "tr",
+            "homeUrl": "https://nonafansub.com"
+          }
+        ]
+      },
+      {
         "name": "Nora Scans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.norascans",
         "resources": {

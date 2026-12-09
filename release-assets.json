@@ -15809,6 +15809,16 @@
       "sha256": "dc0c11514f7387d1c00234d3e1b962b197809e910efe838ab6ad58e87bd01f12"
     }
   },
+  "eu.kanade.tachiyomi.extension.tr.nonafansub": {
+    "apk": {
+      "name": "tachiyomi-tr.nonafansub-v1.6.60.apk",
+      "sha256": "6f03778556ed72afc95a5da3f7f68cc9595b27cbc8718dbd443679ce455b11a3"
+    },
+    "jar": {
+      "name": "tachiyomi-tr.nonafansub-v1.6.60.jar",
+      "sha256": "321ebb94a771fd4d6af1fe34d181618686f1b3d21da38be5d24cd7fbd7635761"
+    }
+  },
   "eu.kanade.tachiyomi.extension.tr.norascans": {
     "apk": {
       "name": "tachiyomi-tr.norascans-v1.6.2.apk",
