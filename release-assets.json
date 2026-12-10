@@ -2581,12 +2581,12 @@
   },
   "eu.kanade.tachiyomi.extension.ar.procomic": {
     "apk": {
-      "name": "tachiyomi-ar.procomic-v1.6.14.apk",
-      "sha256": "b6bfa5c63c5da5178fb1ceb8f2d39288ae288812d9f2951edfb21c104beabc3b"
+      "name": "tachiyomi-ar.procomic-v1.6.15.apk",
+      "sha256": "0deb86c6d81079d91550b02b6ddd52405bc11ff77cf7b716a421069ac10c43ab"
     },
     "jar": {
-      "name": "tachiyomi-ar.procomic-v1.6.14.jar",
-      "sha256": "a100cddc8a8d03078b9ab0523242be3ea212d16b7539e55543aae79cfd882356"
+      "name": "tachiyomi-ar.procomic-v1.6.15.jar",
+      "sha256": "0ab43b91723df1acbc4ba7b252cc7b0e8c2839b467b7a8f789c3c45da72ef15a"
     }
   },
   "eu.kanade.tachiyomi.extension.ar.reuomanga": {
@@ -4361,12 +4361,12 @@
   },
   "eu.kanade.tachiyomi.extension.en.irovedout": {
     "apk": {
-      "name": "tachiyomi-en.irovedout-v1.6.3.apk",
-      "sha256": "d0426897464b4fa5fc7733bfe569cc7dc9a31ad3859d1b3ffb6c249a68800143"
+      "name": "tachiyomi-en.irovedout-v1.6.4.apk",
+      "sha256": "a9949e9304aec2db89af17ce1f0152ef41d1d917e946debbe745837c10532f1d"
     },
     "jar": {
-      "name": "tachiyomi-en.irovedout-v1.6.3.jar",
-      "sha256": "c8d7b605e9827bf08757649aa2a82a5fc2124a7d261925458fb784ca98cdb810"
+      "name": "tachiyomi-en.irovedout-v1.6.4.jar",
+      "sha256": "de74ae8bd0f5807dcc5455a7603da1eb7770724912fbb8f67ff4bc4fb7f0d1ac"
     }
   },
   "eu.kanade.tachiyomi.extension.en.jinmangas": {
@@ -13481,12 +13481,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.leituramanga": {
     "apk": {
-      "name": "tachiyomi-pt.leituramanga-v1.6.4.apk",
-      "sha256": "64476297423fe59d0c1467ff798b144d82dcf048638d3a7f4b1a4e09f56334a1"
+      "name": "tachiyomi-pt.leituramanga-v1.6.5.apk",
+      "sha256": "85b22a003e9d06495791e467c522633f5038c566a2cc17db1efcbb6c6a4ead68"
     },
     "jar": {
-      "name": "tachiyomi-pt.leituramanga-v1.6.4.jar",
-      "sha256": "4887cece8e99cc2c00be4e16ce1f80c7b17eb325433fe048dae7a719c6b8f3c5"
+      "name": "tachiyomi-pt.leituramanga-v1.6.5.jar",
+      "sha256": "d18c3b2ea1f5b925293df19e29b9a2f6ef65efa456802f78262789867e795da3"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.ler999": {
@@ -17511,12 +17511,12 @@
   },
   "eu.kanade.tachiyomi.extension.zh.ikmmh": {
     "apk": {
-      "name": "tachiyomi-zh.ikmmh-v1.6.4.apk",
-      "sha256": "f969cde14f4e1ec2aa017ac293f153e7008ade595e45ce8b61645fef9701b887"
+      "name": "tachiyomi-zh.ikmmh-v1.6.5.apk",
+      "sha256": "68cc7a021a1b1ba3e748a2b11bad70094f02c04fbc2d2c2817619ebacef716d6"
     },
     "jar": {
-      "name": "tachiyomi-zh.ikmmh-v1.6.4.jar",
-      "sha256": "22b1bfc62951f87b8c6d3f8453484f946f45ddcaff9bcbb46aa9b0829c45b3cb"
+      "name": "tachiyomi-zh.ikmmh-v1.6.5.jar",
+      "sha256": "cca4808dff3ebecbfe6a8d6b79f88c382be249b0086496c05f31f37b661ba712"
     }
   },
   "eu.kanade.tachiyomi.extension.zh.iqiyi": {
@@ -17591,12 +17591,12 @@
   },
   "eu.kanade.tachiyomi.extension.zh.kaobeimanhua": {
     "apk": {
-      "name": "tachiyomi-zh.kaobeimanhua-v1.6.3.apk",
-      "sha256": "dd52a2a3297cb44dd6f2a4042ed9044f24d105326fd4bf54edeb9422fec3c4b7"
+      "name": "tachiyomi-zh.kaobeimanhua-v1.6.4.apk",
+      "sha256": "ed4d5c420a38c855bfc6ed06a0392bdafd48a1ed3d21418134aa844fd24a5273"
     },
     "jar": {
-      "name": "tachiyomi-zh.kaobeimanhua-v1.6.3.jar",
-      "sha256": "94825f0ba05f5fdbbdc9291cea3fe03906c715fc9ee210b1911f2e7e79a6bcf8"
+      "name": "tachiyomi-zh.kaobeimanhua-v1.6.4.jar",
+      "sha256": "d7b6ee7f06919e783cc863de93315520862be2df102b50be4c7534bf46687ab9"
     }
   },
   "eu.kanade.tachiyomi.extension.zh.komiic": {
@@ -17911,12 +17911,12 @@
   },
   "eu.kanade.tachiyomi.extension.zh.tencentcomics": {
     "apk": {
-      "name": "tachiyomi-zh.tencentcomics-v1.6.3.apk",
-      "sha256": "bfd49dd1441857120360497151ab9195b7c5a63b2140aaed04da200dad61bd12"
+      "name": "tachiyomi-zh.tencentcomics-v1.6.4.apk",
+      "sha256": "ccbebefa613f8c2059453d6d2d3926db50b3a685cd5647d1762d935e403be033"
     },
     "jar": {
-      "name": "tachiyomi-zh.tencentcomics-v1.6.3.jar",
-      "sha256": "3d09a4e44bf9649116e9b9b1095c66ae0f55c5dee1015ebac1f25d2bc966d78f"
+      "name": "tachiyomi-zh.tencentcomics-v1.6.4.jar",
+      "sha256": "a796caa04c8c0dcc7c54894c64b02ea4bb068cfecd21030430bef6990786dad1"
     }
   },
   "eu.kanade.tachiyomi.extension.zh.terrahistoricus": {
