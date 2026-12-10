@@ -7900,13 +7900,13 @@
         "name": "One Piece Fans",
         "packageName": "eu.kanade.tachiyomi.extension.all.onepiecefans",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-0/tachiyomi-all.onepiecefans-v1.6.2.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-all.onepiecefans-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/all/onepiecefans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-0/tachiyomi-all.onepiecefans-v1.6.2.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-all.onepiecefans-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -12323,13 +12323,13 @@
         "name": "StellarSaber",
         "packageName": "eu.kanade.tachiyomi.extension.ar.stellarsaber",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-0/tachiyomi-ar.stellarsaber-v1.6.36.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-ar.stellarsaber-v1.6.37.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/ar/stellarsaber/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-0/tachiyomi-ar.stellarsaber-v1.6.36.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-ar.stellarsaber-v1.6.37.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106036",
-        "versionName": "1.6.36",
+        "versionCode": "106037",
+        "versionName": "1.6.37",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -13793,23 +13793,24 @@
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.en.comix",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-0/tachiyomi-en.comix-v1.6.70.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-en.comix-v1.6.71.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/en/comix/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-0/tachiyomi-en.comix-v1.6.70.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-en.comix-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "7537715367149829912",
             "name": "Comix",
             "language": "en",
-            "homeUrl": "https://comix.to",
+            "homeUrl": "https://comix.li",
             "mirrorUrls": [
-              "https://comix.to",
-              "https://comix.ws"
+              "https://comix.li",
+              "https://comix.ws",
+              "https://comix.st"
             ]
           }
         ]
@@ -14322,13 +14323,13 @@
         "name": "EbookRenta",
         "packageName": "eu.kanade.tachiyomi.extension.en.ebookrenta",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-0/tachiyomi-en.ebookrenta-v1.6.4.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-en.ebookrenta-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/en/ebookrenta/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-0/tachiyomi-en.ebookrenta-v1.6.4.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-en.ebookrenta-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -17163,17 +17164,17 @@
         "name": "MangaBolt",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangabolt",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-1/tachiyomi-en.mangabolt-v1.6.2.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-en.mangabolt-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/en/mangabolt/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-1/tachiyomi-en.mangabolt-v1.6.2.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-en.mangabolt-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
-            "id": "286088605022156276",
+            "id": "2479028501198536052",
             "name": "MangaBolt",
             "language": "en",
             "homeUrl": "https://mangabolt.com"
@@ -19864,20 +19865,20 @@
         "name": "Manhwalike",
         "packageName": "eu.kanade.tachiyomi.extension.en.manhwalike",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-1/tachiyomi-en.manhwalike-v1.6.2.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-en.manhwalike-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/en/manhwalike/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-1/tachiyomi-en.manhwalike-v1.6.2.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-en.manhwalike-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "3472935303493224823",
             "name": "Manhwalike",
             "language": "en",
-            "homeUrl": "https://manhwalike.com"
+            "homeUrl": "https://manhwato.com"
           }
         ]
       },
@@ -21212,13 +21213,13 @@
         "name": "Pornhwa.me",
         "packageName": "eu.kanade.tachiyomi.extension.en.pornhwame",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-1/tachiyomi-en.pornhwame-v1.6.2.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-en.pornhwame-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/en/pornhwame/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-1/tachiyomi-en.pornhwame-v1.6.2.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-en.pornhwame-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -25261,13 +25262,13 @@
         "name": "Komiwa",
         "packageName": "eu.kanade.tachiyomi.extension.es.komiwa",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-1/tachiyomi-es.komiwa-v1.6.7.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-es.komiwa-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/es/komiwa/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-1/tachiyomi-es.komiwa-v1.6.7.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-es.komiwa-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -30758,13 +30759,13 @@
         "name": "Hentai Zone",
         "packageName": "eu.kanade.tachiyomi.extension.it.hentaizone",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-2/tachiyomi-it.hentaizone-v1.6.2.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-it.hentaizone-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/it/hentaizone/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-2/tachiyomi-it.hentaizone-v1.6.2.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-it.hentaizone-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -36876,13 +36877,13 @@
         "name": "MegaHentai",
         "packageName": "eu.kanade.tachiyomi.extension.pt.megahentai",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-3/tachiyomi-pt.megahentai-v1.6.1.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-pt.megahentai-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/megahentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-3/tachiyomi-pt.megahentai-v1.6.1.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-pt.megahentai-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -38641,6 +38642,27 @@
         ]
       },
       {
+        "name": "Rutoki",
+        "packageName": "eu.kanade.tachiyomi.extension.ru.rutoki",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-ru.rutoki-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/ru/rutoki/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-ru.rutoki-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2671590975664455263",
+            "name": "Rutoki",
+            "language": "ru",
+            "homeUrl": "https://rutoki.com"
+          }
+        ]
+      },
+      {
         "name": "SeiManga",
         "packageName": "eu.kanade.tachiyomi.extension.ru.seimanga",
         "resources": {
@@ -38813,6 +38835,27 @@
             "name": "WaManga",
             "language": "ru",
             "homeUrl": "https://wamanga.ru"
+          }
+        ]
+      },
+      {
+        "name": "Web Fandom",
+        "packageName": "eu.kanade.tachiyomi.extension.ru.webfandom",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-ru.webfandom-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/ru/webfandom/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-ru.webfandom-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2360364354461725574",
+            "name": "Web Fandom",
+            "language": "ru",
+            "homeUrl": "https://webfandom.ru"
           }
         ]
       },
@@ -44178,13 +44221,13 @@
         "name": "YuriGarden",
         "packageName": "eu.kanade.tachiyomi.extension.vi.yurigarden",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-3/tachiyomi-vi.yurigarden-v1.6.16.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-vi.yurigarden-v1.6.17.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/vi/yurigarden/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-3/tachiyomi-vi.yurigarden-v1.6.16.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-vi.yurigarden-v1.6.17.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106016",
-        "versionName": "1.6.16",
+        "versionCode": "106017",
+        "versionName": "1.6.17",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -46070,9 +46113,9 @@
         "name": "Zazhimi",
         "packageName": "eu.kanade.tachiyomi.extension.zh.zazhimi",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-3/tachiyomi-zh.zazhimi-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/zh/zazhimi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a3819ea-3/tachiyomi-zh.zazhimi-v1.6.3.jar"
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-zh.zazhimi-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/all/zazhimi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-zh.zazhimi-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -46082,7 +46125,7 @@
           {
             "id": "6466445276541048432",
             "name": "\u6742\u5fd7\u8ff7",
-            "language": "zh",
+            "language": "all",
             "homeUrl": "https://www.zazhimi.net"
           }
         ]
