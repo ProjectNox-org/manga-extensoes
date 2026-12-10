@@ -46110,27 +46110,6 @@
         ]
       },
       {
-        "name": "Zazhimi",
-        "packageName": "eu.kanade.tachiyomi.extension.zh.zazhimi",
-        "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-zh.zazhimi-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/all/zazhimi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/2b18508/tachiyomi-zh.zazhimi-v1.6.3.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "6466445276541048432",
-            "name": "\u6742\u5fd7\u8ff7",
-            "language": "all",
-            "homeUrl": "https://www.zazhimi.net"
-          }
-        ]
-      },
-      {
         "name": "Zerobyw",
         "packageName": "eu.kanade.tachiyomi.extension.zh.zerobyw",
         "resources": {

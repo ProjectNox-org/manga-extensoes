@@ -18039,16 +18039,6 @@
       "sha256": "d2d212945a7d9c751185a73c0424098715f6eebbc14eed33daf13ee65d7850b2"
     }
   },
-  "eu.kanade.tachiyomi.extension.zh.zazhimi": {
-    "apk": {
-      "name": "tachiyomi-zh.zazhimi-v1.6.3.apk",
-      "sha256": "ba1d38ea8a26137c059a247d17a54cad001beba986c3a37c474288d42f05c879"
-    },
-    "jar": {
-      "name": "tachiyomi-zh.zazhimi-v1.6.3.jar",
-      "sha256": "c9e98a70ffbc13656bbd9c67935668a2599ff2c98b07eb87b0c7d4ff25a1d910"
-    }
-  },
   "eu.kanade.tachiyomi.extension.zh.zerobyw": {
     "apk": {
       "name": "tachiyomi-zh.zerobyw-v1.6.3.apk",
