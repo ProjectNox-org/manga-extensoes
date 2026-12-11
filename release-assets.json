@@ -3591,12 +3591,12 @@
   },
   "eu.kanade.tachiyomi.extension.en.ebookrenta": {
     "apk": {
-      "name": "tachiyomi-en.ebookrenta-v1.6.5.apk",
-      "sha256": "6e34d700447f101805d6c905404c36cae257ce8393b0b52968e02dc1290472a4"
+      "name": "tachiyomi-en.ebookrenta-v1.6.6.apk",
+      "sha256": "57ef22b87ad9591537b4b4c35a9639b6b2781084575657a6cf68a029d623efdf"
     },
     "jar": {
-      "name": "tachiyomi-en.ebookrenta-v1.6.5.jar",
-      "sha256": "174dd876cdde760a0a84479a24b1e805f7a6200b4ef965d2efcf7d482a200017"
+      "name": "tachiyomi-en.ebookrenta-v1.6.6.jar",
+      "sha256": "4aba14c0b62df7ce04efe1bba9dea549d00013a5ca2c5d31903add59fb673a17"
     }
   },
   "eu.kanade.tachiyomi.extension.en.eggporncomics": {
@@ -14341,12 +14341,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.xxxyaoi": {
     "apk": {
-      "name": "tachiyomi-pt.xxxyaoi-v1.6.80.apk",
-      "sha256": "db76dd445675dd1342332420020cdf7f06ea41e6754bb515985def59ee3a1986"
+      "name": "tachiyomi-pt.xxxyaoi-v1.6.81.apk",
+      "sha256": "e592f42156c3de3e68293cc97986278c8449921231f37dc6d536ad29b3fbfb44"
     },
     "jar": {
-      "name": "tachiyomi-pt.xxxyaoi-v1.6.80.jar",
-      "sha256": "2e70a41b6955ebdedefe2eacf22936135c11364e98cc2bf33f1f16f6d551711e"
+      "name": "tachiyomi-pt.xxxyaoi-v1.6.81.jar",
+      "sha256": "dc33c26cfd81099371d4e3814203bc420cdfccb1c38576abfe615c0ad2e5f250"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.yaoifanclub": {
