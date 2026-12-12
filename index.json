@@ -37516,6 +37516,27 @@
         ]
       },
       {
+        "name": "Project Nox",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.projectnox",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7b6c56c/tachiyomi-pt.projectnox-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/projectnox/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7b6c56c/tachiyomi-pt.projectnox-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4679942111973328872",
+            "name": "Project Nox",
+            "language": "pt-BR",
+            "homeUrl": "https://projectnox.org"
+          }
+        ]
+      },
+      {
         "name": "Quadrinhos de Sexo",
         "packageName": "eu.kanade.tachiyomi.extension.pt.quadrinhosdesexo",
         "resources": {
