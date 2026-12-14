@@ -13911,12 +13911,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.onereader": {
     "apk": {
-      "name": "tachiyomi-pt.onereader-v1.6.9.apk",
-      "sha256": "3a0a2780b99f2a6ace4163e06b5a475ac7674e89a7f089254095055b7bfac0cf"
+      "name": "tachiyomi-pt.onereader-v1.6.10.apk",
+      "sha256": "5ab8cbf6caae8fa6744ac1ecf0254ca19f0aa70ad4dc297a6952357cba22a4b5"
     },
     "jar": {
-      "name": "tachiyomi-pt.onereader-v1.6.9.jar",
-      "sha256": "ead477260ee4670254d926aa26c04adbfe950e55a213f3d19bf17c4e146598d9"
+      "name": "tachiyomi-pt.onereader-v1.6.10.jar",
+      "sha256": "d7b6b095a074518f5b8b48a0c067398a09806bd8ae5d275b3a916f85f2aeac7f"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.osakascan": {

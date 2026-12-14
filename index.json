@@ -37330,13 +37330,13 @@
         "name": "OneReader",
         "packageName": "eu.kanade.tachiyomi.extension.pt.onereader",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7d86e17-2/tachiyomi-pt.onereader-v1.6.9.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/ad31d78/tachiyomi-pt.onereader-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/onereader/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7d86e17-2/tachiyomi-pt.onereader-v1.6.9.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/ad31d78/tachiyomi-pt.onereader-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
