@@ -14381,12 +14381,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.yomumangas": {
     "apk": {
-      "name": "tachiyomi-pt.yomumangas-v1.6.8.apk",
-      "sha256": "cfc87648b2c6fdff55b315327456933fc69e2a5939c0251da02ca2ac5600d993"
+      "name": "tachiyomi-pt.yomumangas-v1.6.9.apk",
+      "sha256": "fbfa4cb31bb5728f66fd685e13c870f475b5a1e66c18cf4e1b60e822b66d49c2"
     },
     "jar": {
-      "name": "tachiyomi-pt.yomumangas-v1.6.8.jar",
-      "sha256": "4654649644233573b9f46a62c8b880f506e6f0c65475c4fa48c99917ed605d73"
+      "name": "tachiyomi-pt.yomumangas-v1.6.9.jar",
+      "sha256": "bab374eff14858bee6abad009a40c21636fe77e409962cfab4501fa314775802"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.yuriverso": {

@@ -38279,13 +38279,13 @@
         "name": "Yomu Mang\u00e1s",
         "packageName": "eu.kanade.tachiyomi.extension.pt.yomumangas",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/6f5bb33-2/tachiyomi-pt.yomumangas-v1.6.8.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/0133666/tachiyomi-pt.yomumangas-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/yomumangas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/6f5bb33-2/tachiyomi-pt.yomumangas-v1.6.8.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/0133666/tachiyomi-pt.yomumangas-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
