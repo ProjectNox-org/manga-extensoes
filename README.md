@@ -12,6 +12,14 @@
   <strong>Distribuição oficial 100% gratuita</strong> · Não pague por instalações ou atualizações oferecidas como serviço oficial do projeto.
 </p>
 
+<p align="center">
+  <a href="https://livepix.gg/projectnox" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/%E2%99%A1%20Apoiar%20o%20Project%20Nox%20via%20LivePix-6D28D9?style=for-the-badge" alt="♡ Apoiar o Project Nox via LivePix">
+  </a>
+  <br>
+  <sub>Apoie o ecossistema Project Nox: sua contribuição mantém tudo gratuito, ativo e sem anúncios — custeando infraestrutura (VPS, Discloud, domínios e serviços) e apoiando a equipe, colaboradores e o pessoal da scan.</sub>
+</p>
+
 ## Como instalar
 
 ### Opção 1: Instalação automática (Android)
