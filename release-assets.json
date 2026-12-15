@@ -13661,12 +13661,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.manganyx": {
     "apk": {
-      "name": "tachiyomi-pt.manganyx-v1.6.10.apk",
-      "sha256": "2d9f3d7d459a8896a577d8e34068b5f19aa33cef903e640c13f3921d684b7474"
+      "name": "tachiyomi-pt.manganyx-v1.6.11.apk",
+      "sha256": "5332d33e57e0a42493f2e4ac114a12f94bdf7449abb82d8da805946457c36f25"
     },
     "jar": {
-      "name": "tachiyomi-pt.manganyx-v1.6.10.jar",
-      "sha256": "2858b35a4b00a8879ccd8ae4a289ba390fba6088e0d00bbd6ab1e944e22dbe9d"
+      "name": "tachiyomi-pt.manganyx-v1.6.11.jar",
+      "sha256": "a930c1645ecd781e558a02f95a9a01de8ab77cdd6d49e5cd8ecea7f9faf82311"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.mangaonline": {
