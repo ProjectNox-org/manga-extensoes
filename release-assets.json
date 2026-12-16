@@ -8421,12 +8421,12 @@
   },
   "eu.kanade.tachiyomi.extension.es.mangacrab": {
     "apk": {
-      "name": "tachiyomi-es.mangacrab-v1.6.29.apk",
-      "sha256": "f2338fcda981e210463bc44fa8fb023fe0f737106275aab0be994faa52e20c91"
+      "name": "tachiyomi-es.mangacrab-v1.6.30.apk",
+      "sha256": "b6f9d5a390a6f7c8ad45549e3718214cacb0c3ad91aac684f907403457a505f3"
     },
     "jar": {
-      "name": "tachiyomi-es.mangacrab-v1.6.29.jar",
-      "sha256": "fec9d466a161551ea3e6112485d44fd647a2f62f48385db2570586e6d842a8e6"
+      "name": "tachiyomi-es.mangacrab-v1.6.30.jar",
+      "sha256": "d0494e39c2ca1c844e8c2423f565d10fa5bf889dee4997a9d413e264b073130a"
     }
   },
   "eu.kanade.tachiyomi.extension.es.mangako": {
@@ -8611,12 +8611,12 @@
   },
   "eu.kanade.tachiyomi.extension.es.mhscans": {
     "apk": {
-      "name": "tachiyomi-es.mhscans-v1.6.74.apk",
-      "sha256": "5206c31b5ec002e886f483efa8375b31376cead61b6591e93b986ecf24844db7"
+      "name": "tachiyomi-es.mhscans-v1.6.75.apk",
+      "sha256": "e17e91c6f733ece859b5ce9d0ac246d9a29d68b811a0ab8eca226891c8766e3f"
     },
     "jar": {
-      "name": "tachiyomi-es.mhscans-v1.6.74.jar",
-      "sha256": "3e97b6651629b8cfd6c91758b68aea670beac4fb4a7b10eeb57964c99b5112d8"
+      "name": "tachiyomi-es.mhscans-v1.6.75.jar",
+      "sha256": "23ac6f78b3152695bd0677de8dcdf5d78b50f6264aed7c3935ff43c00f2da520"
     }
   },
   "eu.kanade.tachiyomi.extension.es.minuscreators": {

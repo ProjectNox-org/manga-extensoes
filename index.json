@@ -25677,13 +25677,13 @@
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/93f69b3-1/tachiyomi-es.mangacrab-v1.6.29.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/63973e6/tachiyomi-es.mangacrab-v1.6.30.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/es/mangacrab/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/93f69b3-1/tachiyomi-es.mangacrab-v1.6.29.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/63973e6/tachiyomi-es.mangacrab-v1.6.30.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106029",
-        "versionName": "1.6.29",
+        "versionCode": "106030",
+        "versionName": "1.6.30",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -26080,13 +26080,13 @@
         "name": "MHScans",
         "packageName": "eu.kanade.tachiyomi.extension.es.mhscans",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/93f69b3-1/tachiyomi-es.mhscans-v1.6.74.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/63973e6/tachiyomi-es.mhscans-v1.6.75.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/es/mhscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/93f69b3-1/tachiyomi-es.mhscans-v1.6.74.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/63973e6/tachiyomi-es.mhscans-v1.6.75.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106074",
-        "versionName": "1.6.74",
+        "versionCode": "106075",
+        "versionName": "1.6.75",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
