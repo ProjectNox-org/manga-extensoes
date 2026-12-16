@@ -1,0 +1,96 @@
+name: Dependabot Safe Auto-Merge
+
+on:
+  pull_request_target:
+    types:
+      - opened
+      - synchronize
+      - reopened
+      - ready_for_review
+  schedule:
+    - cron: "30 7,19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: dependabot-auto-merge-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  process:
+    name: Process Dependabot PR(s)
+    if: >
+      github.event_name != 'pull_request_target' ||
+      (github.event.pull_request.user.login == 'dependabot[bot]' &&
+       github.event.pull_request.head.repo.full_name == github.repository &&
+       github.event.pull_request.draft == false)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch Dependabot metadata
+        id: metadata
+        if: github.event_name == 'pull_request_target'
+        uses: dependabot/fetch-metadata@21025c705c08248db411dc16f3619e6b5f9ea21a # v2
+        with:
+          github-token: ${{ github.token }}
+
+      - name: Process current Dependabot PR
+        if: github.event_name == 'pull_request_target'
+        env:
+          GH_TOKEN: ${{ secrets.BOT_PAT || secrets.SYNC_PAT || github.token }}
+          APPROVE_TOKEN: ${{ secrets.BOT_PAT || secrets.SYNC_PAT }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          UPDATE_TYPE: ${{ steps.metadata.outputs.update-type }}
+          DEPENDENCY_NAMES: ${{ steps.metadata.outputs.dependency-names }}
+        run: |
+          set -euo pipefail
+          if [ "${UPDATE_TYPE:-}" = "version-update:semver-major" ]; then
+            gh pr comment "$PR_URL" --body "Major update detected for ${DEPENDENCY_NAMES:-dependency}. Auto-merge skipped; manual review required."
+            exit 0
+          fi
+          if [ -n "${APPROVE_TOKEN:-}" ]; then
+            gh pr review --approve "$PR_URL" || echo "Approval not applied (token missing permission or own PR)."
+          fi
+          gh pr merge --auto --squash --delete-branch "$PR_URL"
+
+      - name: Sweep open Dependabot PRs
+        if: github.event_name != 'pull_request_target'
+        env:
+          GH_TOKEN: ${{ secrets.BOT_PAT || secrets.SYNC_PAT || github.token }}
+          APPROVE_TOKEN: ${{ secrets.BOT_PAT || secrets.SYNC_PAT }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          mapfile -t prs < <(gh pr list -R "$REPO" --state open --author app/dependabot --limit 50 --json number,url,title,mergeable,isDraft,statusCheckRollup --jq '.[] | [.number,.url,.title,.mergeable,(.isDraft|tostring),(.statusCheckRollup // [] | map(.conclusion // .status) | join(","))] | @tsv')
+          for row in "${prs[@]}"; do
+            IFS=$'\t' read -r num url title mergeable draft checks <<< "$row"
+            echo "Processing PR #$num: $title"
+            if [ "$draft" = "true" ]; then
+              continue
+            fi
+            if [ "$mergeable" = "CONFLICTING" ]; then
+              gh pr comment "$url" --body "@dependabot rebase" || true
+              continue
+            fi
+            joined=$(printf ',%s,' "$checks")
+            case "$joined" in
+              *,FAILURE,*|*,ERROR,*|*,TIMED_OUT,*|*,CANCELLED,*|*,ACTION_REQUIRED,*)
+                gh pr edit "$url" --add-label "needs-manual-fix" 2>/dev/null || true
+                gh pr comment "$url" --body "Automatic checks failed (${checks:-no checks reported}). Manual fix required before merge." || true
+                continue
+                ;;
+            esac
+            if python3 -c 'import re,sys; m=re.search(r"from\s+v?(\d+)\.(\d+)\.(\d+)\s+to\s+v?(\d+)\.(\d+)\.(\d+)", sys.argv[1]); raise SystemExit(0 if m and m.group(1) != m.group(4) else 1)' "$title"; then
+              gh pr edit "$url" --add-label "needs-manual-fix" 2>/dev/null || true
+              gh pr comment "$url" --body "Major update detected (${title}). Auto-merge skipped; manual review required." || true
+              continue
+            fi
+            if [ -n "${APPROVE_TOKEN:-}" ]; then
+              gh pr review --approve "$url" || true
+            fi
+            gh pr merge --auto --squash --delete-branch "$url" || true
+          done
