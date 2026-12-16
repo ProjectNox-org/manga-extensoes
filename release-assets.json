@@ -13511,12 +13511,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.leitordemangas": {
     "apk": {
-      "name": "tachiyomi-pt.leitordemangas-v1.6.65.apk",
-      "sha256": "c2ad5181a2c47f53419cd9553678c807979873dc83f0d85f07a7ce38e68506af"
+      "name": "tachiyomi-pt.leitordemangas-v1.6.66.apk",
+      "sha256": "24d974662e1bc4cc5e493bafab01e201e21b54a8b5eff4545826bfaa637a7971"
     },
     "jar": {
-      "name": "tachiyomi-pt.leitordemangas-v1.6.65.jar",
-      "sha256": "e1cc3136dd1f686a35bf928fea6872ed6e2c4845cec6fe0cb1ad27638b39d046"
+      "name": "tachiyomi-pt.leitordemangas-v1.6.66.jar",
+      "sha256": "2a7083ffb77bfe7b79f416d87c0b89ced20af2c74fcd7ae87a6e13cd00322059"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.leitorreverse": {
@@ -13661,12 +13661,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.manganyx": {
     "apk": {
-      "name": "tachiyomi-pt.manganyx-v1.6.11.apk",
-      "sha256": "fd90e14b9d28dea6ee3ab23d1a3c6e22a032c2b81f9d32c4d29b4a8f1cc04f6d"
+      "name": "tachiyomi-pt.manganyx-v1.6.12.apk",
+      "sha256": "3da0d1e37abc48eaed4fdb0783c12ab97ab18354f2651d18d312d1f4345d141c"
     },
     "jar": {
-      "name": "tachiyomi-pt.manganyx-v1.6.11.jar",
-      "sha256": "1243f5df6b37a88c12a22b9928d39eda75a598f0b4cf4bb18a522f5bafb52ff9"
+      "name": "tachiyomi-pt.manganyx-v1.6.12.jar",
+      "sha256": "83a282b4cd9f8e1072002510ca7dc0e431514b80d1237e82033f424658f5ced6"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.mangaonline": {
@@ -13691,12 +13691,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.mangasbrasuka": {
     "apk": {
-      "name": "tachiyomi-pt.mangasbrasuka-v1.6.68.apk",
-      "sha256": "14a10501ca4c710161d6cd7a0c19d028639dc8173ca75f6e709a238e1d306f96"
+      "name": "tachiyomi-pt.mangasbrasuka-v1.6.69.apk",
+      "sha256": "17b4fa8405820aa1d9cb3037bb2817511497bff92ca8ffbc585d34e36b751850"
     },
     "jar": {
-      "name": "tachiyomi-pt.mangasbrasuka-v1.6.68.jar",
-      "sha256": "ffaf2172dadcbf1aeec5a9c352aed43c1d75b72040c310a6b1985d651eb4ee2f"
+      "name": "tachiyomi-pt.mangasbrasuka-v1.6.69.jar",
+      "sha256": "eb639788efa9a0160b71c876c63bd04f7c84222860e8670b40b4589d2d4422c5"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.mangastop": {
@@ -13811,12 +13811,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.mugiwarasoficial": {
     "apk": {
-      "name": "tachiyomi-pt.mugiwarasoficial-v1.6.68.apk",
-      "sha256": "e2d5feddd60c21c7df522fdd151f439ab72a04ec2677ed37ce58ad24590099ee"
+      "name": "tachiyomi-pt.mugiwarasoficial-v1.6.69.apk",
+      "sha256": "8b0e0701e1dbd68300c7d7dc04128602ce802f8a0a0d852d9653c8dc8c789e13"
     },
     "jar": {
-      "name": "tachiyomi-pt.mugiwarasoficial-v1.6.68.jar",
-      "sha256": "b7f5aab89f981a36782fa30026216019634d2e34b5a9f0483d7d2da042c1ae1c"
+      "name": "tachiyomi-pt.mugiwarasoficial-v1.6.69.jar",
+      "sha256": "262d47fbae2471e0abd02121f4d4b3fbc866f3941aed2cf2af6126cc2c7d4db7"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.muitohentai": {

@@ -36452,13 +36452,13 @@
         "name": "Leitor de Mangas",
         "packageName": "eu.kanade.tachiyomi.extension.pt.leitordemangas",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/93f69b3-2/tachiyomi-pt.leitordemangas-v1.6.65.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7a2ec30/tachiyomi-pt.leitordemangas-v1.6.66.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/leitordemangas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/93f69b3-2/tachiyomi-pt.leitordemangas-v1.6.65.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7a2ec30/tachiyomi-pt.leitordemangas-v1.6.66.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106065",
-        "versionName": "1.6.65",
+        "versionCode": "106066",
+        "versionName": "1.6.66",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -36767,13 +36767,13 @@
         "name": "Manga NXY",
         "packageName": "eu.kanade.tachiyomi.extension.pt.manganyx",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/93f69b3-2/tachiyomi-pt.manganyx-v1.6.11.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7a2ec30/tachiyomi-pt.manganyx-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/manganyx/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/93f69b3-2/tachiyomi-pt.manganyx-v1.6.11.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7a2ec30/tachiyomi-pt.manganyx-v1.6.12.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106011",
-        "versionName": "1.6.11",
+        "versionCode": "106012",
+        "versionName": "1.6.12",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -36830,13 +36830,13 @@
         "name": "Mangas Brasuka",
         "packageName": "eu.kanade.tachiyomi.extension.pt.mangasbrasuka",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/93f69b3-2/tachiyomi-pt.mangasbrasuka-v1.6.68.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7a2ec30/tachiyomi-pt.mangasbrasuka-v1.6.69.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/mangasbrasuka/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/93f69b3-2/tachiyomi-pt.mangasbrasuka-v1.6.68.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7a2ec30/tachiyomi-pt.mangasbrasuka-v1.6.69.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106068",
-        "versionName": "1.6.68",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -37082,13 +37082,13 @@
         "name": "Mugiwaras Oficial",
         "packageName": "eu.kanade.tachiyomi.extension.pt.mugiwarasoficial",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/93f69b3-2/tachiyomi-pt.mugiwarasoficial-v1.6.68.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7a2ec30/tachiyomi-pt.mugiwarasoficial-v1.6.69.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/mugiwarasoficial/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/93f69b3-2/tachiyomi-pt.mugiwarasoficial-v1.6.68.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7a2ec30/tachiyomi-pt.mugiwarasoficial-v1.6.69.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106068",
-        "versionName": "1.6.68",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
