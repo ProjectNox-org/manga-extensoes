@@ -12889,6 +12889,16 @@
       "sha256": "51037066519d8e1e71c1b9ab851f8badc7ab6f734461425ba10468e85f4d4284"
     }
   },
+  "eu.kanade.tachiyomi.extension.pt.ascenderscan": {
+    "apk": {
+      "name": "tachiyomi-pt.ascenderscan-v1.6.1.apk",
+      "sha256": "46fde558ca8b3c120bbc13f7c272148dc7f7203b59681115ed5432193c7fac95"
+    },
+    "jar": {
+      "name": "tachiyomi-pt.ascenderscan-v1.6.1.jar",
+      "sha256": "dce31b6f2e199e8a04f0dd4fab56ee1fab9a05704382ef03818257088b8a544d"
+    }
+  },
   "eu.kanade.tachiyomi.extension.pt.astratoons": {
     "apk": {
       "name": "tachiyomi-pt.astratoons-v1.6.4.apk",
