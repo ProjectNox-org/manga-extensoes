@@ -26,7 +26,6 @@
 
 O GitHub bloqueia links que abrem aplicativos diretamente a partir do README. Para adicionar o catálogo com um toque pelo navegador do seu celular Android, acesse a página oficial de instalação:
 
-[**Adicionar catálogo ao Mihon pelo portal oficial**](https://projectnox-org.github.io/extensoes/#mihon)
 
 Se o aplicativo não abrir automaticamente ou o seu fork não reconhecer o link, use a instalação manual abaixo.
 
@@ -95,7 +94,6 @@ Para migrar para a URL oficial da organização:
 Encontrou uma fonte que parou de carregar capítulos ou quer pedir uma nova extensão?
 
 - **Central de Pedidos ([`project-nox-requests`](https://github.com/ProjectNox-org/project-nox-requests)):** abrir pedidos de novas extensões e relatar problemas.
-- **Tracker ([Project Nox Tracker](https://projectnox-org.github.io/project-nox-tracker/)):** consultar e acompanhar o status das solicitações.
 
 ## Informações técnicas
 
