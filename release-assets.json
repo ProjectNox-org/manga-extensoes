@@ -971,12 +971,12 @@
   },
   "eu.kanade.tachiyomi.extension.all.luscious": {
     "apk": {
-      "name": "tachiyomi-all.luscious-v1.6.8.apk",
-      "sha256": "74f18074b0a5ad171a28db1f91cc88b80977e6c1941835851e4137674d46a19c"
+      "name": "tachiyomi-all.luscious-v1.6.9.apk",
+      "sha256": "869491bda8deb77cac1f2fa12ea5391198c26fd04eb5b3f0be43fd88a583e0dd"
     },
     "jar": {
-      "name": "tachiyomi-all.luscious-v1.6.8.jar",
-      "sha256": "96267348b7318ade8bbe553d5fc114d0c05687092ea08c2900d2870fad71271c"
+      "name": "tachiyomi-all.luscious-v1.6.9.jar",
+      "sha256": "d25d3ef6e23bf1cc8067f09e357d2dc8afff4bf40b25979e5901dc068b5979af"
     }
   },
   "eu.kanade.tachiyomi.extension.all.magicaltranslators": {
@@ -1071,12 +1071,12 @@
   },
   "eu.kanade.tachiyomi.extension.all.mangafire": {
     "apk": {
-      "name": "tachiyomi-all.mangafire-v1.6.44.apk",
-      "sha256": "87713bbda83a99e93c07370aa529b4711d4687807d8c084af2142a9a5cdca2c2"
+      "name": "tachiyomi-all.mangafire-v1.6.45.apk",
+      "sha256": "38763814d71b4f50ae302d1736da7340fb1fdda21720e9849336b0e716a9dae1"
     },
     "jar": {
-      "name": "tachiyomi-all.mangafire-v1.6.44.jar",
-      "sha256": "44a7fa725880e8060e68b7322af5d01f4d99693f65a342f14f67bdda6b5ba10b"
+      "name": "tachiyomi-all.mangafire-v1.6.45.jar",
+      "sha256": "ce7b9ca1e502389013d383813cf94c251f10bca92764a8be54c1564aaa620eee"
     }
   },
   "eu.kanade.tachiyomi.extension.all.mangaforfree": {
@@ -8421,12 +8421,12 @@
   },
   "eu.kanade.tachiyomi.extension.es.mangacrab": {
     "apk": {
-      "name": "tachiyomi-es.mangacrab-v1.6.30.apk",
-      "sha256": "782bf0cd7477e18116d07ec4f64e11492d101e1b639838ef917805e20d17ecf6"
+      "name": "tachiyomi-es.mangacrab-v1.6.31.apk",
+      "sha256": "f552c6c54a46ab71f96b7b7b985496f39f3f8c6b9eb5c08f6736dd18e03e6a8f"
     },
     "jar": {
-      "name": "tachiyomi-es.mangacrab-v1.6.30.jar",
-      "sha256": "8205d3d31d512e762e799ab0a81f5b4d5a9a12fa34942a7ed8a00e2ecf0a24ff"
+      "name": "tachiyomi-es.mangacrab-v1.6.31.jar",
+      "sha256": "56bfd0e69b910a2e91c1665f2c8451ba009e7d6a1de821a75283ce6853b62b3c"
     }
   },
   "eu.kanade.tachiyomi.extension.es.mangako": {
@@ -8911,12 +8911,12 @@
   },
   "eu.kanade.tachiyomi.extension.es.submanhwa": {
     "apk": {
-      "name": "tachiyomi-es.submanhwa-v1.6.6.apk",
-      "sha256": "23e04858b75149dc4cf067f276b70f686098b9dfcb54ad5bc2743145b5348ffc"
+      "name": "tachiyomi-es.submanhwa-v1.6.7.apk",
+      "sha256": "f411cceef2a02194bcb24914428be82f4d205b8ff23db5e4d7661084f6c010bb"
     },
     "jar": {
-      "name": "tachiyomi-es.submanhwa-v1.6.6.jar",
-      "sha256": "c9a7146f20868d0bf693d385c7ea3ae5ecb7693c94bf370c616c359cae8c88ce"
+      "name": "tachiyomi-es.submanhwa-v1.6.7.jar",
+      "sha256": "de627ba8bb6f2c0d00920a4b3ac475495cb85a8e5d1b2c9c6af276b20eb15de3"
     }
   },
   "eu.kanade.tachiyomi.extension.es.taurusfansub": {
@@ -9557,6 +9557,16 @@
     "jar": {
       "name": "tachiyomi-fr.mangasoriginesst-v1.6.2.jar",
       "sha256": "5e65fe26d10067f9fc49e99154b38e10851c3076f71347b84b7600c0fd4ba0e0"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.fr.nebulascans": {
+    "apk": {
+      "name": "tachiyomi-fr.nebulascans-v1.6.0.apk",
+      "sha256": "e1ea3e5be2deeeb02261bc1391ea83c1c171339e81af6eb494bd154f65ec6f5c"
+    },
+    "jar": {
+      "name": "tachiyomi-fr.nebulascans-v1.6.0.jar",
+      "sha256": "390156d787d75165bba217811fa5221eeaab251e12d0881949652ef0e38bb184"
     }
   },
   "eu.kanade.tachiyomi.extension.fr.onlyyaoiscantrad": {
@@ -10451,12 +10461,12 @@
   },
   "eu.kanade.tachiyomi.extension.id.mgkomik": {
     "apk": {
-      "name": "tachiyomi-id.mgkomik-v1.6.82.apk",
-      "sha256": "b61ff8dd0bdb54fe0d4a5cb0d55e14b532c415f2045723534d8ed6b9004991db"
+      "name": "tachiyomi-id.mgkomik-v1.6.83.apk",
+      "sha256": "91a7e646e757505ad911fddf03b39bc8caad8a0a12c223205e780bd2a92ceb97"
     },
     "jar": {
-      "name": "tachiyomi-id.mgkomik-v1.6.82.jar",
-      "sha256": "13114534f60287d51dec6c550ca9a703d752023ee5d05fbb2a82d6aa78cb1cf2"
+      "name": "tachiyomi-id.mgkomik-v1.6.83.jar",
+      "sha256": "6abdb00f4e9f32a7fd4098cf5fdc668d40a4ece3ad10fbf0050ed5347aa306ae"
     }
   },
   "eu.kanade.tachiyomi.extension.id.mihentai": {
@@ -14601,12 +14611,12 @@
   },
   "eu.kanade.tachiyomi.extension.ru.nudemoon": {
     "apk": {
-      "name": "tachiyomi-ru.nudemoon-v1.6.34.apk",
-      "sha256": "09de54270c94024a387845721fe94317b7a24d89ab85b21e2cded0a9046f8279"
+      "name": "tachiyomi-ru.nudemoon-v1.6.35.apk",
+      "sha256": "de99a0e80138ec5e0bb896a85dcad06121cf3802901c8f08e4c5fdb0d073331b"
     },
     "jar": {
-      "name": "tachiyomi-ru.nudemoon-v1.6.34.jar",
-      "sha256": "914b12576dc19699dded7b8b29c7de7eaee771d7fbc9cfd5c0e382e6d21d2246"
+      "name": "tachiyomi-ru.nudemoon-v1.6.35.jar",
+      "sha256": "bb28475ff6b4445608ca7a86919153c4758a35b6bbece27428cc6a85e48b5382"
     }
   },
   "eu.kanade.tachiyomi.extension.ru.puremanga": {
@@ -16711,12 +16721,12 @@
   },
   "eu.kanade.tachiyomi.extension.vi.lxhentai": {
     "apk": {
-      "name": "tachiyomi-vi.lxhentai-v1.6.47.apk",
-      "sha256": "84dfc7986d44fed40eaf2a387d37bb18d2d0722c760ac0c0f9e851f342337733"
+      "name": "tachiyomi-vi.lxhentai-v1.6.48.apk",
+      "sha256": "f00c417a30926d9993ef1a312ac0d33f9fb6b385d1f48a8f5222db376705a87d"
     },
     "jar": {
-      "name": "tachiyomi-vi.lxhentai-v1.6.47.jar",
-      "sha256": "8cbb30e71200ca31f1359e6bcb3a6e2f738e5036baacc8c052199887e9014800"
+      "name": "tachiyomi-vi.lxhentai-v1.6.48.jar",
+      "sha256": "3be743e3ebea6437adf2e22487d4a543ccf503c2de3b7e9014421968c66ce533"
     }
   },
   "eu.kanade.tachiyomi.extension.vi.lxmangaorg": {
