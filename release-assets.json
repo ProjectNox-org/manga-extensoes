@@ -509,6 +509,16 @@
       "sha256": "c35a76222807bcb5c34ab27939478893730e869a2966e3546e221383ca8b6567"
     }
   },
+  "eu.kanade.tachiyomi.extension.all.googledrive": {
+    "apk": {
+      "name": "tachiyomi-all.googledrive-v1.6.0.apk",
+      "sha256": "997cf0196f3507f7abb883e473495bb422a8f6d31b912b634f5de41b267942fb"
+    },
+    "jar": {
+      "name": "tachiyomi-all.googledrive-v1.6.0.jar",
+      "sha256": "129f28e24c94aa285ca37bc1a564a6eb27aa66c4697f09890757a3bc460c701e"
+    }
+  },
   "eu.kanade.tachiyomi.extension.all.grabberzone": {
     "apk": {
       "name": "tachiyomi-all.grabberzone-v1.6.62.apk",
@@ -1781,12 +1791,12 @@
   },
   "eu.kanade.tachiyomi.extension.all.tappytoon": {
     "apk": {
-      "name": "tachiyomi-all.tappytoon-v1.6.5.apk",
-      "sha256": "1c33a753ef17e9715b98076591ea1cbfcd0bc1bde0594fdfe3f8a56a96076f04"
+      "name": "tachiyomi-all.tappytoon-v1.6.6.apk",
+      "sha256": "341e9c3f8cda6a9b35b38fe9f312fa87b511e6b97f701bd48ebea6f14f984cb0"
     },
     "jar": {
-      "name": "tachiyomi-all.tappytoon-v1.6.5.jar",
-      "sha256": "50b9ed4751f614a1cae453517f9a534abace471e023431254a8078beb145a963"
+      "name": "tachiyomi-all.tappytoon-v1.6.6.jar",
+      "sha256": "6022e802d0c26b33a231bf40cfdfa8680a31ea414a6d8424f9dec07fa5aee9ca"
     }
   },
   "eu.kanade.tachiyomi.extension.all.thehentai": {
@@ -9191,12 +9201,12 @@
   },
   "eu.kanade.tachiyomi.extension.fr.blossomscans": {
     "apk": {
-      "name": "tachiyomi-fr.blossomscans-v1.6.3.apk",
-      "sha256": "56b6e2560cf5b57ba5e187e812d2759688b73b7a8860c6cad14e1e86ba7217fd"
+      "name": "tachiyomi-fr.blossomscans-v1.6.4.apk",
+      "sha256": "85253db561064540ec54133efebbb705af345c25d2349b2007ce42417af8c2de"
     },
     "jar": {
-      "name": "tachiyomi-fr.blossomscans-v1.6.3.jar",
-      "sha256": "ef1227c5113fce6966bee3bb376ec118299483d06b791a73b38145f1b14aa82f"
+      "name": "tachiyomi-fr.blossomscans-v1.6.4.jar",
+      "sha256": "cc07d509a1e0313d0f8461d4c90e4fcb75ce0680bfd0a1e210951882dfe45840"
     }
   },
   "eu.kanade.tachiyomi.extension.fr.bluesolo": {
@@ -9569,6 +9579,16 @@
       "sha256": "390156d787d75165bba217811fa5221eeaab251e12d0881949652ef0e38bb184"
     }
   },
+  "eu.kanade.tachiyomi.extension.fr.noblescans": {
+    "apk": {
+      "name": "tachiyomi-fr.noblescans-v1.6.1.apk",
+      "sha256": "eb0749a4f56fecef4035a270a4cfb802d7bf37557d9f6bc920df1ac6693373af"
+    },
+    "jar": {
+      "name": "tachiyomi-fr.noblescans-v1.6.1.jar",
+      "sha256": "6809c813d784fc46ec67c1c1898bd79de34f7f42641a54170cad039565669cac"
+    }
+  },
   "eu.kanade.tachiyomi.extension.fr.onlyyaoiscantrad": {
     "apk": {
       "name": "tachiyomi-fr.onlyyaoiscantrad-v1.6.3.apk",
@@ -9931,12 +9951,12 @@
   },
   "eu.kanade.tachiyomi.extension.id.cosmicscansid": {
     "apk": {
-      "name": "tachiyomi-id.cosmicscansid-v1.6.5.apk",
-      "sha256": "10594c1bee6f0831a0147892e14c51a2e30eb6092f552667f19146fd11a7810a"
+      "name": "tachiyomi-id.cosmicscansid-v1.6.6.apk",
+      "sha256": "6dbcb767650c294e264abcdd8e0fb4fc3bee30c657f55a69cc73ee035746c3b6"
     },
     "jar": {
-      "name": "tachiyomi-id.cosmicscansid-v1.6.5.jar",
-      "sha256": "cb061a6785aac676b95b98564d137f108a63874c0d830e3decec2d11a2e94ac8"
+      "name": "tachiyomi-id.cosmicscansid-v1.6.6.jar",
+      "sha256": "20e1be61a7fbf48d07d9fe31a7ad30e864b7b690a74c431ac87d6755ed707a45"
     }
   },
   "eu.kanade.tachiyomi.extension.id.crotpedia": {
@@ -10011,12 +10031,12 @@
   },
   "eu.kanade.tachiyomi.extension.id.holotoon": {
     "apk": {
-      "name": "tachiyomi-id.holotoon-v1.6.5.apk",
-      "sha256": "c3bb41f489c1c1539f23d57d75189ac9031f4168d79f284c241bdb0491375d1c"
+      "name": "tachiyomi-id.holotoon-v1.6.6.apk",
+      "sha256": "db5cb0bd72f37917f8310baec2c69b7c8941361ee2d36d85bfd080260ac38a4d"
     },
     "jar": {
-      "name": "tachiyomi-id.holotoon-v1.6.5.jar",
-      "sha256": "77d1ec91f37694bcd534e5cdbc87b28aaa8d9bbc532a28709b8214a793e85805"
+      "name": "tachiyomi-id.holotoon-v1.6.6.jar",
+      "sha256": "003e7e35a84688b69ddb5c27d30144f7013869b57a6e14322c288c443372ff69"
     }
   },
   "eu.kanade.tachiyomi.extension.id.hwago": {
