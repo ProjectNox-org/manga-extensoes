@@ -13771,12 +13771,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.mangotoons": {
     "apk": {
-      "name": "tachiyomi-pt.mangotoons-v1.6.3.apk",
-      "sha256": "39296af871ddeb23881df34792fd59de8579752415b9a8457033566ee99d3671"
+      "name": "tachiyomi-pt.mangotoons-v1.6.4.apk",
+      "sha256": "73e13efeaa99a67de5cf2592dbfb0fe4d5c6e55c577cbaf450879d6e431c7990"
     },
     "jar": {
-      "name": "tachiyomi-pt.mangotoons-v1.6.3.jar",
-      "sha256": "893a6d40c0c1b6bdbbd5bc899d9245529641e4bb3ddf12521e74b8564c24968a"
+      "name": "tachiyomi-pt.mangotoons-v1.6.4.jar",
+      "sha256": "5682ba3b9f234f242c653cf1fba45f33d1f47133ce2af6a3f3733f5a02a51cbe"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.manhastro": {
