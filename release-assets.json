@@ -13831,12 +13831,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.montetai": {
     "apk": {
-      "name": "tachiyomi-pt.montetai-v1.6.69.apk",
-      "sha256": "96f661a69a0db9b4b35ddbf21dac925da8def864461f8b3237dd75d635bd14ff"
+      "name": "tachiyomi-pt.montetai-v1.6.70.apk",
+      "sha256": "9d9264de2aaddba0b316360b722c571a6ca2fa5014cf81d6ce1dfcd9471e34f9"
     },
     "jar": {
-      "name": "tachiyomi-pt.montetai-v1.6.69.jar",
-      "sha256": "8e04cfd17b9fb13ef19cced0215d7c6416ab3de5a4cdf5fe3e8c43997936c6b8"
+      "name": "tachiyomi-pt.montetai-v1.6.70.jar",
+      "sha256": "8cc4947d6bb70d42e80531bd02735d37c143be6e9cdbc3de4647cba6a0a79007"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.mrtenzus": {
