@@ -38321,13 +38321,13 @@
         "name": "XXX Yaoi",
         "packageName": "eu.kanade.tachiyomi.extension.pt.xxxyaoi",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-2/tachiyomi-pt.xxxyaoi-v1.6.82.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/41c873b/tachiyomi-pt.xxxyaoi-v1.6.83.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/xxxyaoi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-2/tachiyomi-pt.xxxyaoi-v1.6.82.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/41c873b/tachiyomi-pt.xxxyaoi-v1.6.83.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106082",
-        "versionName": "1.6.82",
+        "versionCode": "106083",
+        "versionName": "1.6.83",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
