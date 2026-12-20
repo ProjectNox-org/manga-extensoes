@@ -11513,13 +11513,13 @@
         "name": "Dilar",
         "packageName": "eu.kanade.tachiyomi.extension.ar.dilar",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-0/tachiyomi-ar.dilar-v1.6.23.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/f8f17d7/tachiyomi-ar.dilar-v1.6.24.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/ar/dilar/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-0/tachiyomi-ar.dilar-v1.6.23.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/f8f17d7/tachiyomi-ar.dilar-v1.6.24.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106023",
-        "versionName": "1.6.23",
+        "versionCode": "106024",
+        "versionName": "1.6.24",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -23208,13 +23208,13 @@
         "name": "Toonkotsu",
         "packageName": "eu.kanade.tachiyomi.extension.en.toonkotsu",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-1/tachiyomi-en.toonkotsu-v1.6.10.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/f8f17d7/tachiyomi-en.toonkotsu-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/en/toonkotsu/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-1/tachiyomi-en.toonkotsu-v1.6.10.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/f8f17d7/tachiyomi-en.toonkotsu-v1.6.11.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106010",
-        "versionName": "1.6.10",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -23567,13 +23567,13 @@
         "name": "VyvyManga",
         "packageName": "eu.kanade.tachiyomi.extension.en.vyvymanga",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-1/tachiyomi-en.vyvymanga-v1.6.48.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/f8f17d7/tachiyomi-en.vyvymanga-v1.6.49.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/en/vyvymanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-1/tachiyomi-en.vyvymanga-v1.6.48.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/f8f17d7/tachiyomi-en.vyvymanga-v1.6.49.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106048",
-        "versionName": "1.6.48",
+        "versionCode": "106049",
+        "versionName": "1.6.49",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -25467,13 +25467,13 @@
         "name": "MangoLibreria",
         "packageName": "eu.kanade.tachiyomi.extension.es.lectormonline",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-1/tachiyomi-es.lectormonline-v1.6.7.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/f8f17d7/tachiyomi-es.lectormonline-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/es/lectormonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-1/tachiyomi-es.lectormonline-v1.6.7.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/f8f17d7/tachiyomi-es.lectormonline-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -39971,13 +39971,13 @@
         "name": "MangaBlackCat",
         "packageName": "eu.kanade.tachiyomi.extension.th.onemanga",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-2/tachiyomi-th.onemanga-v1.6.2.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/f8f17d7/tachiyomi-th.onemanga-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/th/mangablackcat/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-2/tachiyomi-th.onemanga-v1.6.2.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/f8f17d7/tachiyomi-th.onemanga-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
