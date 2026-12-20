@@ -13911,12 +13911,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.nhentaibr": {
     "apk": {
-      "name": "tachiyomi-pt.nhentaibr-v1.6.2.apk",
-      "sha256": "308ac9cbca77fb7d830455cbb72bfea28298227f64f620927462ce2555b50338"
+      "name": "tachiyomi-pt.nhentaibr-v1.6.3.apk",
+      "sha256": "8c9284bcddfaa1a98015c0dd7003d836bd949aeca400900b9387460db00f7f01"
     },
     "jar": {
-      "name": "tachiyomi-pt.nhentaibr-v1.6.2.jar",
-      "sha256": "a3ad39bdfb7e068034f0e5efa363c621a0584140d97199f5ead38c992fa6780c"
+      "name": "tachiyomi-pt.nhentaibr-v1.6.3.jar",
+      "sha256": "e3550f7201d43f19d6d3359d61ad0dde81a1b45368bea3eb9a03dc9dfb65462d"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.ninjascan": {
