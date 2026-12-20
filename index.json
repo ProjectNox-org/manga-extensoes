@@ -4607,13 +4607,13 @@
         "name": "Lunar Manga",
         "packageName": "eu.kanade.tachiyomi.extension.all.lunaranime",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-0/tachiyomi-all.lunaranime-v1.6.17.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/8066516/tachiyomi-all.lunaranime-v1.6.18.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/all/lunaranime/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-0/tachiyomi-all.lunaranime-v1.6.17.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/8066516/tachiyomi-all.lunaranime-v1.6.18.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106017",
-        "versionName": "1.6.17",
+        "versionCode": "106018",
+        "versionName": "1.6.18",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
