@@ -14431,12 +14431,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.xxxyaoi": {
     "apk": {
-      "name": "tachiyomi-pt.xxxyaoi-v1.6.84.apk",
-      "sha256": "7cfec200cccdd9700515a39937bb1d8f5a8a3ba5478f856e7d040c3bc25360a4"
+      "name": "tachiyomi-pt.xxxyaoi-v1.6.85.apk",
+      "sha256": "4dbe0439e0a04fbee405b09ebc9253828bd925ff1150226cba8773291f4c3430"
     },
     "jar": {
-      "name": "tachiyomi-pt.xxxyaoi-v1.6.84.jar",
-      "sha256": "25cbfabc0ef2afe9defa3f831eb632a43462c67e26d05fde50b1d38b46236b37"
+      "name": "tachiyomi-pt.xxxyaoi-v1.6.85.jar",
+      "sha256": "2893e9b76a15a94667fa73f1b23a7f0ec273f04bf4332ecf9f63804718be7e7e"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.yaoifanclub": {
