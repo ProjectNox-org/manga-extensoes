@@ -13849,6 +13849,16 @@
       "sha256": "adec0e76459f789cc2b731877dce00df8f62ada34c936da0f2506d21ad86d128"
     }
   },
+  "eu.kanade.tachiyomi.extension.pt.mightyscan": {
+    "apk": {
+      "name": "tachiyomi-pt.mightyscan-v1.6.1.apk",
+      "sha256": "7f5e519c988ae86b7890f3a2c0837e331ea1901e2c38d0383aa0d04c266f1d49"
+    },
+    "jar": {
+      "name": "tachiyomi-pt.mightyscan-v1.6.1.jar",
+      "sha256": "ee3cdaf24d9836ff04ee6d81fa61ae6e864c8ff0ced52ce3867b4704b743c128"
+    }
+  },
   "eu.kanade.tachiyomi.extension.pt.minitwoscan": {
     "apk": {
       "name": "tachiyomi-pt.minitwoscan-v1.6.63.apk",
