@@ -861,12 +861,12 @@
   },
   "eu.kanade.tachiyomi.extension.all.kodokustudio": {
     "apk": {
-      "name": "tachiyomi-all.kodokustudio-v1.6.58.apk",
-      "sha256": "b09a3af401233a6bc541cdf8c7a1cf2ec1dbac881adf4c306539ca0dd728f6a7"
+      "name": "tachiyomi-all.kodokustudio-v1.6.59.apk",
+      "sha256": "a359981704e70c4d0d69cefc633c3264299ba131e313b4e4659c8a3965b0c9c3"
     },
     "jar": {
-      "name": "tachiyomi-all.kodokustudio-v1.6.58.jar",
-      "sha256": "626e58234638e3170f49520c670d770f4ef3787e74354027373c0949d4dea602"
+      "name": "tachiyomi-all.kodokustudio-v1.6.59.jar",
+      "sha256": "007385d21248e266919f48a463563c9a81ffe22898d4b13ddcb2046543bc5949"
     }
   },
   "eu.kanade.tachiyomi.extension.all.koharu": {
@@ -2021,12 +2021,12 @@
   },
   "eu.kanade.tachiyomi.extension.all.yellownote": {
     "apk": {
-      "name": "tachiyomi-all.yellownote-v1.6.3.apk",
-      "sha256": "f872e66f48997ca37379575d8f6db44210cf923e364f702f4eee1ab8bca87a50"
+      "name": "tachiyomi-all.yellownote-v1.6.4.apk",
+      "sha256": "3d3ca2eec3a772d0dcc36ab22ab833c167ae6506db21a300b2db20687c9432e9"
     },
     "jar": {
-      "name": "tachiyomi-all.yellownote-v1.6.3.jar",
-      "sha256": "71f86952052aa2ef8e7f4a4ce8acd826257bfb9435f574b44118a503e2c2c004"
+      "name": "tachiyomi-all.yellownote-v1.6.4.jar",
+      "sha256": "1503091eba5c2564f00d6555289e19ddf2fa5542b498796c7d045e71715dc566"
     }
   },
   "eu.kanade.tachiyomi.extension.all.yespornpics": {
@@ -11997,6 +11997,16 @@
     "jar": {
       "name": "tachiyomi-ja.mangaraw-v1.6.4.jar",
       "sha256": "ec615a0c3dacb11d4e9fe1c723adf95ee2d6605fc27c7b9aa8ee37b56b697408"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.ja.mangarawai": {
+    "apk": {
+      "name": "tachiyomi-ja.mangarawai-v1.6.0.apk",
+      "sha256": "528a81e7e019c5d3b8c6b4bcf476daef006381ef5f8e2d40d1af8446e42e1027"
+    },
+    "jar": {
+      "name": "tachiyomi-ja.mangarawai-v1.6.0.jar",
+      "sha256": "c0440455e606f933edf832f42421771a9c41c1fec81ead6f843c6fac78871625"
     }
   },
   "eu.kanade.tachiyomi.extension.ja.mangarawbest": {

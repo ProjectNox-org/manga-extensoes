@@ -4216,20 +4216,20 @@
         "name": "Kodoku Studio",
         "packageName": "eu.kanade.tachiyomi.extension.all.kodokustudio",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-0/tachiyomi-all.kodokustudio-v1.6.58.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/04d373c/tachiyomi-all.kodokustudio-v1.6.59.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/all/kodokustudio/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-0/tachiyomi-all.kodokustudio-v1.6.58.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/04d373c/tachiyomi-all.kodokustudio-v1.6.59.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106058",
-        "versionName": "1.6.58",
+        "versionCode": "106059",
+        "versionName": "1.6.59",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "4730948540511990292",
             "name": "Kodoku Studio",
             "language": "all",
-            "homeUrl": "https://kodokueasyaccess.com"
+            "homeUrl": "https://kodokustudio.com"
           }
         ]
       },
@@ -10909,13 +10909,13 @@
         "name": "YellowNote",
         "packageName": "eu.kanade.tachiyomi.extension.all.yellownote",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-0/tachiyomi-all.yellownote-v1.6.3.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/04d373c/tachiyomi-all.yellownote-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/all/yellownote/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-0/tachiyomi-all.yellownote-v1.6.3.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/04d373c/tachiyomi-all.yellownote-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -33077,6 +33077,27 @@
             "name": "MangaRaw",
             "language": "ja",
             "homeUrl": "https://mangaraw.co.uk"
+          }
+        ]
+      },
+      {
+        "name": "Mangaraw.ai",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangarawai",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/04d373c/tachiyomi-ja.mangarawai-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/ja/mangarawai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/04d373c/tachiyomi-ja.mangarawai-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2961776281695568757",
+            "name": "Mangaraw.ai",
+            "language": "ja",
+            "homeUrl": "https://mangaraw.ai"
           }
         ]
       },
