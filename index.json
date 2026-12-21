@@ -36655,9 +36655,9 @@
         "name": "ToonLivre",
         "packageName": "eu.kanade.tachiyomi.extension.pt.mangalivre",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-2/tachiyomi-pt.mangalivre-v1.6.97.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/61782d7/tachiyomi-pt.mangalivre-v1.6.97.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/mangalivre/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/fc64a10-2/tachiyomi-pt.mangalivre-v1.6.97.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/61782d7/tachiyomi-pt.mangalivre-v1.6.97.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106097",

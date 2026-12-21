@@ -13682,11 +13682,11 @@
   "eu.kanade.tachiyomi.extension.pt.mangalivre": {
     "apk": {
       "name": "tachiyomi-pt.mangalivre-v1.6.97.apk",
-      "sha256": "575fe5c84915d1e0e33167c94945d92d83ebaf72e92f005a2425ed2d4353cc10"
+      "sha256": "0d0b7f92b13e61e91781b46ee956fddfb4e467840e81fd55c80b96a971ff785c"
     },
     "jar": {
       "name": "tachiyomi-pt.mangalivre-v1.6.97.jar",
-      "sha256": "8958c86d70f246bf3b0cc66cb0043c9ca5e385a1159d4bc221ca5d0d600dc075"
+      "sha256": "2a14cb172f4b6ae5c737667ecbd680e7bc2f7f0c803edb66c84ad946d1b8dd96"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.mangalivreblog": {
