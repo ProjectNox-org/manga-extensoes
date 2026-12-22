@@ -14091,12 +14091,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.projectnox": {
     "apk": {
-      "name": "tachiyomi-pt.projectnox-v1.6.4.apk",
-      "sha256": "7eccfef7888d8c9d45dd406988f8f3ae878dae869ae44b57ee8a4ca773fb8a81"
+      "name": "tachiyomi-pt.projectnox-v1.6.5.apk",
+      "sha256": "8b85a6d0b93366faa8ec11fb0041c07ff6dee56113fa2b69918518c11e45fd01"
     },
     "jar": {
-      "name": "tachiyomi-pt.projectnox-v1.6.4.jar",
-      "sha256": "3b125ccb68ea6ba79a6ea006541fb9207cd1a33aecbf1b38f793f8b7e458823c"
+      "name": "tachiyomi-pt.projectnox-v1.6.5.jar",
+      "sha256": "f448a2fccb010d7b5f24a88b337a3cf3e045ce96024afc7393a5321e948599d1"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.quadrinhosdesexo": {
