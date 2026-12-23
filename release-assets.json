@@ -2651,12 +2651,12 @@
   },
   "eu.kanade.tachiyomi.extension.ar.procomic": {
     "apk": {
-      "name": "tachiyomi-ar.procomic-v1.6.17.apk",
-      "sha256": "49f0cce6ef4335bf39fea6fc683cb68d796fdcb431cb076d42fe39950c44042a"
+      "name": "tachiyomi-ar.procomic-v1.6.18.apk",
+      "sha256": "20f80c4c4dd25aa82442242e1c1d8d8c1c8794075ff9ac3c794ec8150e9cd08c"
     },
     "jar": {
-      "name": "tachiyomi-ar.procomic-v1.6.17.jar",
-      "sha256": "e7d9d100cba9cf23a7b12a3d77167bab6d5b2844612ec201cacb891e4ad27889"
+      "name": "tachiyomi-ar.procomic-v1.6.18.jar",
+      "sha256": "2ab21d1e24c7fa008879d634828dc819e36354be81647adf4013cf5ba531ed28"
     }
   },
   "eu.kanade.tachiyomi.extension.ar.reuomanga": {
@@ -2871,12 +2871,12 @@
   },
   "eu.kanade.tachiyomi.extension.en.alphamanga": {
     "apk": {
-      "name": "tachiyomi-en.alphamanga-v1.6.5.apk",
-      "sha256": "13ebcf1eaeb9f86da616c4dfcf31bf710309faf0942a3b41f17ad3e93b0dfe52"
+      "name": "tachiyomi-en.alphamanga-v1.6.6.apk",
+      "sha256": "352534cf23135e678750a102b2aa88348654b9023ff50b0c786ff8e0faa49b0c"
     },
     "jar": {
-      "name": "tachiyomi-en.alphamanga-v1.6.5.jar",
-      "sha256": "dbb8e21344f8f5e4224e41dcfd47b3dcc4294c0034907cb490e57ca5fe564842"
+      "name": "tachiyomi-en.alphamanga-v1.6.6.jar",
+      "sha256": "86a73234424b4e3db3d92a917ffa0aad3f469aedb8d42eecc2769fe991413afa"
     }
   },
   "eu.kanade.tachiyomi.extension.en.apcomics": {
@@ -8231,12 +8231,12 @@
   },
   "eu.kanade.tachiyomi.extension.es.ikigaimangas": {
     "apk": {
-      "name": "tachiyomi-es.ikigaimangas-v1.6.46.apk",
-      "sha256": "d4f2dddc8f5a551d59b416295263f3d772ef5c7fbd3340773f7eb12a6d31da48"
+      "name": "tachiyomi-es.ikigaimangas-v1.6.47.apk",
+      "sha256": "3c5646cceb9d79aac0fe9f874fca0d1e81f1c82fb5f9eea6b5cbaeb36f1ec7e5"
     },
     "jar": {
-      "name": "tachiyomi-es.ikigaimangas-v1.6.46.jar",
-      "sha256": "939a01f41ee7200d7ef6394026392c3995a1a04b6fcbfb7a832469a8726f649a"
+      "name": "tachiyomi-es.ikigaimangas-v1.6.47.jar",
+      "sha256": "f2314433b07d6829a0616f697213a695a7b45f69b99d6d13daa0a83015f67a56"
     }
   },
   "eu.kanade.tachiyomi.extension.es.ikuhentai": {
@@ -14247,6 +14247,16 @@
     "jar": {
       "name": "tachiyomi-pt.saikaiscan-v1.6.3.jar",
       "sha256": "9928e93d395d153a82b24bb1df59d75e032b142e44a9d9f9dce29344368a1b10"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.pt.sakuramangas": {
+    "apk": {
+      "name": "tachiyomi-pt.sakuramangas-v1.6.7.apk",
+      "sha256": "9d7407dc1d0ce60102ade6e5de0416efcfe042da45c28052487f30b96d21cce4"
+    },
+    "jar": {
+      "name": "tachiyomi-pt.sakuramangas-v1.6.7.jar",
+      "sha256": "7c1ae80981eac3881a178b64533e9562a4b90314a97196a4394d268692d74546"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.sexkomix": {
