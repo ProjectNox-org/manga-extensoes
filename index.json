@@ -37936,13 +37936,13 @@
         "name": "Portal Yaoi",
         "packageName": "eu.kanade.tachiyomi.extension.pt.portalyaoi",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-pt.portalyaoi-v1.6.70.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/6ec3461/tachiyomi-pt.portalyaoi-v1.6.71.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/portalyaoi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-pt.portalyaoi-v1.6.70.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/6ec3461/tachiyomi-pt.portalyaoi-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {

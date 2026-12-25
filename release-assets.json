@@ -14251,12 +14251,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.portalyaoi": {
     "apk": {
-      "name": "tachiyomi-pt.portalyaoi-v1.6.70.apk",
-      "sha256": "0fb3483ab237622e94fdb840b2b1360d12a4e5837267669c72b2605be79023ff"
+      "name": "tachiyomi-pt.portalyaoi-v1.6.71.apk",
+      "sha256": "5e6c8f563eaaae9b8783a9ab19d80d900fd9c7751d8ddcbce7b0ab013bf10174"
     },
     "jar": {
-      "name": "tachiyomi-pt.portalyaoi-v1.6.70.jar",
-      "sha256": "24a95fb91fb6dd82ae9bb213812a6ea0f78880012d61b091eab33e72ce26f441"
+      "name": "tachiyomi-pt.portalyaoi-v1.6.71.jar",
+      "sha256": "e9f8c62e1b71a2e84066d5d25453f3e744fd81a0f54d1bcbf60765f86bfb08bd"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.projectnox": {
