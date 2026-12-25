@@ -18519,6 +18519,16 @@
       "sha256": "f8e10edb2adf824bc08ead046ea2753d944537afc0ca2aaa75bc8ffecf992864"
     }
   },
+  "eu.kanade.tachiyomi.extension.zh.yibenmanhua": {
+    "apk": {
+      "name": "tachiyomi-zh.yibenmanhua-v1.6.0.apk",
+      "sha256": "0a498b4b90e557a2fc5de2b1ceffe7c686f4b8c6e0f39f4007a2b2007e3148a9"
+    },
+    "jar": {
+      "name": "tachiyomi-zh.yibenmanhua-v1.6.0.jar",
+      "sha256": "c273dd3b6296d8b36688bb980be067494903d834573bb001e4d98f736d086287"
+    }
+  },
   "eu.kanade.tachiyomi.extension.zh.yiqiqimanhua": {
     "apk": {
       "name": "tachiyomi-zh.yiqiqimanhua-v1.6.3.apk",

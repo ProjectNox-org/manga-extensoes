@@ -47070,6 +47070,27 @@
         ]
       },
       {
+        "name": "YiBenManhua",
+        "packageName": "eu.kanade.tachiyomi.extension.zh.yibenmanhua",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/98c35db/tachiyomi-zh.yibenmanhua-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/zh/yibenmanhua/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/98c35db/tachiyomi-zh.yibenmanhua-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2472624854445721301",
+            "name": "\u4e00\u672c\u6f2b\u753b",
+            "language": "zh",
+            "homeUrl": "https://www.yibenmanhua.com"
+          }
+        ]
+      },
+      {
         "name": "177Manhua",
         "packageName": "eu.kanade.tachiyomi.extension.zh.yiqiqimanhua",
         "resources": {
