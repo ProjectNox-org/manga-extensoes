@@ -14351,12 +14351,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.saikaiscan": {
     "apk": {
-      "name": "tachiyomi-pt.saikaiscan-v1.6.3.apk",
-      "sha256": "e4c9c4533338f3bf42d46c4df8e74c41f771ce74b106c346e190d4a342cac2dd"
+      "name": "tachiyomi-pt.saikaiscan-v1.6.4.apk",
+      "sha256": "306eb5ff41918e7e248bca675f88a9caa5f3c9e3d087bd39e5f3e2f9e2c11884"
     },
     "jar": {
-      "name": "tachiyomi-pt.saikaiscan-v1.6.3.jar",
-      "sha256": "9928e93d395d153a82b24bb1df59d75e032b142e44a9d9f9dce29344368a1b10"
+      "name": "tachiyomi-pt.saikaiscan-v1.6.4.jar",
+      "sha256": "1872f0fb37338ae21fc1512a6d3d3cfc85c3b602c75e4da28ba82ef282e0d9ec"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.sakuramangas": {
