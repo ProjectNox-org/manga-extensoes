@@ -6986,56 +6986,56 @@
         "name": "Manhuarm",
         "packageName": "eu.kanade.tachiyomi.extension.all.manhuarm",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-0/tachiyomi-all.manhuarm-v1.6.6.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/e481261/tachiyomi-all.manhuarm-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/all/manhuarm/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-0/tachiyomi-all.manhuarm-v1.6.6.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/e481261/tachiyomi-all.manhuarm-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "797946349800265191",
             "name": "Manhuarm",
             "language": "ar",
-            "homeUrl": "https://manhuarmtl.com"
+            "homeUrl": "https://manhuarm.com"
           },
           {
             "id": "7690709834650404718",
             "name": "Manhuarm",
             "language": "en",
-            "homeUrl": "https://manhuarmtl.com"
+            "homeUrl": "https://manhuarm.com"
           },
           {
             "id": "8547169224512757621",
             "name": "Manhuarm",
             "language": "es",
-            "homeUrl": "https://manhuarmtl.com"
+            "homeUrl": "https://manhuarm.com"
           },
           {
             "id": "8537659881437820380",
             "name": "Manhuarm",
             "language": "fr",
-            "homeUrl": "https://manhuarmtl.com"
+            "homeUrl": "https://manhuarm.com"
           },
           {
             "id": "6421419166134585378",
             "name": "Manhuarm",
             "language": "id",
-            "homeUrl": "https://manhuarmtl.com"
+            "homeUrl": "https://manhuarm.com"
           },
           {
             "id": "7611240442736670513",
             "name": "Manhuarm",
             "language": "it",
-            "homeUrl": "https://manhuarmtl.com"
+            "homeUrl": "https://manhuarm.com"
           },
           {
             "id": "5618121635049025093",
             "name": "Manhuarm",
             "language": "pt-BR",
-            "homeUrl": "https://manhuarmtl.com"
+            "homeUrl": "https://manhuarm.com"
           }
         ]
       },

@@ -1261,12 +1261,12 @@
   },
   "eu.kanade.tachiyomi.extension.all.manhuarm": {
     "apk": {
-      "name": "tachiyomi-all.manhuarm-v1.6.6.apk",
-      "sha256": "769b45f10cb661eb72c076faf34d4fe5e34a9ce85df2b58f1a73e21dc5756286"
+      "name": "tachiyomi-all.manhuarm-v1.6.7.apk",
+      "sha256": "cd0f32fdfb712354cf37b3a5a0a3e8fb61cc3cba21579c064fade3b778f2f6f5"
     },
     "jar": {
-      "name": "tachiyomi-all.manhuarm-v1.6.6.jar",
-      "sha256": "2c837a11379913b8fe0fac001f45394e741bdbad8a118538f921cdcd93daaaec"
+      "name": "tachiyomi-all.manhuarm-v1.6.7.jar",
+      "sha256": "b3bf2711a1f8e8a58a7013bc7c2069a668b41984b5cc801195b5fd08dbb21c37"
     }
   },
   "eu.kanade.tachiyomi.extension.all.manhwa18cc": {
