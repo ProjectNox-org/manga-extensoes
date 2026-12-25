@@ -749,6 +749,16 @@
       "sha256": "33adc6d25913c4c5c1f73b8182b91d85b57e64d5502025c8290a2ba87ccbc223"
     }
   },
+  "eu.kanade.tachiyomi.extension.all.hotleak": {
+    "apk": {
+      "name": "tachiyomi-all.hotleak-v1.6.0.apk",
+      "sha256": "e769021c58eaf3e2de798f63e6d7a5de63417ee4a916a006ab1d638bfbe0ec80"
+    },
+    "jar": {
+      "name": "tachiyomi-all.hotleak-v1.6.0.jar",
+      "sha256": "d7e273f14aa38f22df352eb2aaf0b3c5f8cb4ef1d2a0f5b2e050a6e006b41d3f"
+    }
+  },
   "eu.kanade.tachiyomi.extension.all.imhentai": {
     "apk": {
       "name": "tachiyomi-all.imhentai-v1.6.29.apk",
@@ -9699,6 +9709,16 @@
       "sha256": "5e65fe26d10067f9fc49e99154b38e10851c3076f71347b84b7600c0fd4ba0e0"
     }
   },
+  "eu.kanade.tachiyomi.extension.fr.mugiwaranostreaming": {
+    "apk": {
+      "name": "tachiyomi-fr.mugiwaranostreaming-v1.6.0.apk",
+      "sha256": "4e64f4c84733b2d71d35291134b019c206d269f06c1f5f62eb5e3af5756f2baa"
+    },
+    "jar": {
+      "name": "tachiyomi-fr.mugiwaranostreaming-v1.6.0.jar",
+      "sha256": "57694217177819727c0f71428b7183498d8433ee7a596eb8c11f6a12ce3fd80b"
+    }
+  },
   "eu.kanade.tachiyomi.extension.fr.nebulascans": {
     "apk": {
       "name": "tachiyomi-fr.nebulascans-v1.6.0.apk",
@@ -10421,12 +10441,12 @@
   },
   "eu.kanade.tachiyomi.extension.id.kumapoi": {
     "apk": {
-      "name": "tachiyomi-id.kumapoi-v1.6.8.apk",
-      "sha256": "5cbbc0febfbf5f1f12e78aca679b187cdde2d86aa8c80dbf8fbf5603db0d353c"
+      "name": "tachiyomi-id.kumapoi-v1.6.9.apk",
+      "sha256": "e60e4f5f0bffe97bc5f1cd871bc7c7abfc2b825f014722c6bf5dcbfff7c0708b"
     },
     "jar": {
-      "name": "tachiyomi-id.kumapoi-v1.6.8.jar",
-      "sha256": "08646d4a861e791e9c6eb931a443f9b4e4ccefefbdb9f42d0abcb210d4a57d2e"
+      "name": "tachiyomi-id.kumapoi-v1.6.9.jar",
+      "sha256": "a33c6c2ddcb80eafb42a8bec2ed2dea43e4daa72f7aa8365e02602a675a17da4"
     }
   },
   "eu.kanade.tachiyomi.extension.id.kumopoi": {
@@ -12669,6 +12689,16 @@
       "sha256": "3eccf4b3e0a914b250df090e372ef5471a45ed7a20fa0521be4e81fad6485bcf"
     }
   },
+  "eu.kanade.tachiyomi.extension.ja.wanpanman": {
+    "apk": {
+      "name": "tachiyomi-ja.wanpanman-v1.6.0.apk",
+      "sha256": "28cf6f7f9f79a7a3bc4500bd2b96c226060e19f48a14c2951825c2a570d6c642"
+    },
+    "jar": {
+      "name": "tachiyomi-ja.wanpanman-v1.6.0.jar",
+      "sha256": "e5fc155e0b803b97154a019f8248488bc4e46754b0cfe58077334025e21bff46"
+    }
+  },
   "eu.kanade.tachiyomi.extension.ja.welovemangaone": {
     "apk": {
       "name": "tachiyomi-ja.welovemangaone-v1.6.2.apk",
@@ -12687,6 +12717,16 @@
     "jar": {
       "name": "tachiyomi-ja.yanmaga-v1.6.2.jar",
       "sha256": "050a28d6071032565c53a9f64dfa158a0676fe6069cfacd2db912261fee36f63"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.ja.yawarakaspirits": {
+    "apk": {
+      "name": "tachiyomi-ja.yawarakaspirits-v1.6.0.apk",
+      "sha256": "d94cdbf077a77fef6ca52df6a100d4c542021e1e8ff36e9c8fd08ccf1f7859bf"
+    },
+    "jar": {
+      "name": "tachiyomi-ja.yawarakaspirits-v1.6.0.jar",
+      "sha256": "6f19fbbb1f77273f5dec8c4b6aa2cbfb43cf853e5779892bda04a6bda509e9ed"
     }
   },
   "eu.kanade.tachiyomi.extension.ja.ynjn": {
@@ -12801,12 +12841,22 @@
   },
   "eu.kanade.tachiyomi.extension.ko.jjaptoon": {
     "apk": {
-      "name": "tachiyomi-ko.jjaptoon-v1.6.1.apk",
-      "sha256": "2308dfd38fde9870ca7eaae47470109a45c3ddeda6d844970e45d783c91b839d"
+      "name": "tachiyomi-ko.jjaptoon-v1.6.2.apk",
+      "sha256": "3ffc122aa37a9905113efdabfc94137eb84b99c5ffe5c321046ae5e0b064bd5c"
     },
     "jar": {
-      "name": "tachiyomi-ko.jjaptoon-v1.6.1.jar",
-      "sha256": "9c0bcc4e027964b354b66bb8011d2c1c0fe9da371c0fdae0a3063e939abc59eb"
+      "name": "tachiyomi-ko.jjaptoon-v1.6.2.jar",
+      "sha256": "8ffec61902db75d58e949e23d6bfb34c2c94cb0639e621ac82564807b388541a"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.ko.kakaopage": {
+    "apk": {
+      "name": "tachiyomi-ko.kakaopage-v1.6.0.apk",
+      "sha256": "80b73c98f0d8f49c0f9df31ae998ea13f65dc64d37a165fabee60b6efb9115b3"
+    },
+    "jar": {
+      "name": "tachiyomi-ko.kakaopage-v1.6.0.jar",
+      "sha256": "82741b1d0252686dcb7de84b85647bb9888d231d668a347005c30b6706e5d10d"
     }
   },
   "eu.kanade.tachiyomi.extension.ko.lezhincomics": {
@@ -12937,6 +12987,16 @@
     "jar": {
       "name": "tachiyomi-ko.toonkor-v1.6.14.jar",
       "sha256": "3722f4b2d99eb68ad1856b18eee30c4891819fcc4587ef16bfedfbd79f6f6dfe"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.ko.toptoon": {
+    "apk": {
+      "name": "tachiyomi-ko.toptoon-v1.6.0.apk",
+      "sha256": "53e143242c78d9843053edd784aa794c5ce10fe3f9233068d66d6c519d40eca6"
+    },
+    "jar": {
+      "name": "tachiyomi-ko.toptoon-v1.6.0.jar",
+      "sha256": "cc6ae742c0e4ee0d2c14730cf39f005ceabca30856704b1d6b73237bb9068f10"
     }
   },
   "eu.kanade.tachiyomi.extension.ko.wolfdotcom": {
@@ -15629,6 +15689,16 @@
       "sha256": "b65e56118ced47e1f517ac7f45492f7e92cd85634a38c7baf7cff9845fc7f419"
     }
   },
+  "eu.kanade.tachiyomi.extension.tr.astreascans": {
+    "apk": {
+      "name": "tachiyomi-tr.astreascans-v1.6.1.apk",
+      "sha256": "e217f9f77e54fcc3cbc8849cd28b79c913f6ca6b579eeb07c7910d1802e8928d"
+    },
+    "jar": {
+      "name": "tachiyomi-tr.astreascans-v1.6.1.jar",
+      "sha256": "4bd61e518fc045148175bdbacde6e5ec00dd301385a57853ffd61e17230d0cec"
+    }
+  },
   "eu.kanade.tachiyomi.extension.tr.averisfansub": {
     "apk": {
       "name": "tachiyomi-tr.averisfansub-v1.6.62.apk",
@@ -15781,12 +15851,12 @@
   },
   "eu.kanade.tachiyomi.extension.tr.holyscans": {
     "apk": {
-      "name": "tachiyomi-tr.holyscans-v1.6.3.apk",
-      "sha256": "0f293cafae460d5b107c6806b57b18e52f6ce8f5fbafddac3f81857b2ec306f0"
+      "name": "tachiyomi-tr.holyscans-v1.6.4.apk",
+      "sha256": "4db9c958b6ddd79869b66d0596382b33f1fbd06cdc355d57635b12a2143a2a9e"
     },
     "jar": {
-      "name": "tachiyomi-tr.holyscans-v1.6.3.jar",
-      "sha256": "ef8e3a26cad64df92e304cf65dbf70b1085d015b645c2c6976aaf2fc2bb4677f"
+      "name": "tachiyomi-tr.holyscans-v1.6.4.jar",
+      "sha256": "527ef0dc49ed8ad1cc282e83a9fceb2399d70ead108c5ae4a6e503d6d0655c06"
     }
   },
   "eu.kanade.tachiyomi.extension.tr.juratempest": {
@@ -15801,12 +15871,12 @@
   },
   "eu.kanade.tachiyomi.extension.tr.kairatoon": {
     "apk": {
-      "name": "tachiyomi-tr.kairatoon-v1.6.3.apk",
-      "sha256": "991597732290801e51abd7960275ae34c923fcc56bd0db76ef899b893dbbad8a"
+      "name": "tachiyomi-tr.kairatoon-v1.6.4.apk",
+      "sha256": "b6be52f3361d3f13cacbdf76d9442ca2e090cd7cb24dde4c89dfbfc5ca9a6b6e"
     },
     "jar": {
-      "name": "tachiyomi-tr.kairatoon-v1.6.3.jar",
-      "sha256": "dea141540bd6b16b2dc2b5416b40f40311acd9c9a32d31d63fea67f6f97d3289"
+      "name": "tachiyomi-tr.kairatoon-v1.6.4.jar",
+      "sha256": "5e3a1416efb991878b86e0e3550f4b61247ec1c55c433f0d67258a99cb7ac2cb"
     }
   },
   "eu.kanade.tachiyomi.extension.tr.kazescans": {
@@ -16127,6 +16197,16 @@
     "jar": {
       "name": "tachiyomi-tr.moondaisyscans-v1.6.9.jar",
       "sha256": "4ee3c588d30bed24640ee9273ec56a0425562a70bccd7c8466164edf57a791e9"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.tr.nairatoon": {
+    "apk": {
+      "name": "tachiyomi-tr.nairatoon-v1.6.1.apk",
+      "sha256": "6958e7a1c7df250f81dba2805ff5413fd9b045aeb7e0648347687c99caeeb385"
+    },
+    "jar": {
+      "name": "tachiyomi-tr.nairatoon-v1.6.1.jar",
+      "sha256": "7c715d9c0b4fa79560678091f05fd29368c19f2240394d4ce94ef931d5a957eb"
     }
   },
   "eu.kanade.tachiyomi.extension.tr.nemesisscans": {
@@ -17599,6 +17679,16 @@
       "sha256": "3ec49d020fed660c15029c0265693b98b65248fe8f7b65d6b22bf5214ce6c7d9"
     }
   },
+  "eu.kanade.tachiyomi.extension.zh.aymry": {
+    "apk": {
+      "name": "tachiyomi-zh.aymry-v1.6.0.apk",
+      "sha256": "c5368ca263e1397c2331e97cc20e9bb71049671254d118276e20453d68030c91"
+    },
+    "jar": {
+      "name": "tachiyomi-zh.aymry-v1.6.0.jar",
+      "sha256": "2a7dc1c22bce6815c42637cfd53bc8c9f5097dff83c886d15ccff17198c3e0e8"
+    }
+  },
   "eu.kanade.tachiyomi.extension.zh.bakamh": {
     "apk": {
       "name": "tachiyomi-zh.bakamh-v1.6.76.apk",
@@ -17807,6 +17897,16 @@
     "jar": {
       "name": "tachiyomi-zh.guazimanhua-v1.6.9.jar",
       "sha256": "15316ae78907c33471651cb0a51fb9c9f5eff18c10e2847ba0577774cec50a5c"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.zh.guoman8": {
+    "apk": {
+      "name": "tachiyomi-zh.guoman8-v1.6.0.apk",
+      "sha256": "227532b81c71325e62c38ed541192fdb3a0ba491be754d62ca3e16d6a988a5b3"
+    },
+    "jar": {
+      "name": "tachiyomi-zh.guoman8-v1.6.0.jar",
+      "sha256": "fff07add3d655a5bba065d42ea1e1384f939dd3fa8f82fdc06ce7dfdb02cd5a3"
     }
   },
   "eu.kanade.tachiyomi.extension.zh.hanabimanga": {
@@ -18177,6 +18277,26 @@
     "jar": {
       "name": "tachiyomi-zh.mikagogo-v1.6.2.jar",
       "sha256": "62840c7e1d4f9b666aedc7b6a8867e13960ff9995253300447cccf65d1b7027c"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.zh.mkzhan": {
+    "apk": {
+      "name": "tachiyomi-zh.mkzhan-v1.6.0.apk",
+      "sha256": "0fce01d706b18e1cd7b45d8eafe2442383ddb8657b4b2bba12aa7cb3d5230daf"
+    },
+    "jar": {
+      "name": "tachiyomi-zh.mkzhan-v1.6.0.jar",
+      "sha256": "96d69862182164ca5cfedf5002422f6c6a872ad5f7816ed2437a334944685114"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.zh.mojoin": {
+    "apk": {
+      "name": "tachiyomi-zh.mojoin-v1.6.0.apk",
+      "sha256": "a3c412994d55d975b9a2fd505e748be3b224c00bf5f0e1a874d8e5676f33140b"
+    },
+    "jar": {
+      "name": "tachiyomi-zh.mojoin-v1.6.0.jar",
+      "sha256": "e9a6423b46c01e0b35fd2a2950ef387513a89fe2f6595eca6784d49fe708ff91"
     }
   },
   "eu.kanade.tachiyomi.extension.zh.mycomic": {
