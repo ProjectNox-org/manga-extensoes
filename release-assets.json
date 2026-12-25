@@ -14132,11 +14132,11 @@
   "eu.kanade.tachiyomi.extension.pt.montetai": {
     "apk": {
       "name": "tachiyomi-pt.montetai-v1.6.70.apk",
-      "sha256": "3adc800990441102f3c58b6304df87e3f73f165909c5d0184529f9c422deacc9"
+      "sha256": "bff0e7fafbeedcda1409833d7a2f0808bfa4b245a60d4e78a92e1de152394899"
     },
     "jar": {
       "name": "tachiyomi-pt.montetai-v1.6.70.jar",
-      "sha256": "1525d7e6ec4a734eec3d222cf7ff45f99d9d8f07f8d39254c5e5762a10ed98a0"
+      "sha256": "b340b00f959e28499ee57b75a2ca52ffb0dc454398e7deeba6d5718f87e7755b"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.mrtenzus": {
@@ -14722,11 +14722,11 @@
   "eu.kanade.tachiyomi.extension.pt.xxxyaoi": {
     "apk": {
       "name": "tachiyomi-pt.xxxyaoi-v1.6.85.apk",
-      "sha256": "a4de4003bde2a119b36ccea00de1a967cb910fc20347e5d35419f226dfd8922d"
+      "sha256": "98357b674a2114f62f63fda13e8c7aeb02c4e35da1e2079875f6feabb1cd69d8"
     },
     "jar": {
       "name": "tachiyomi-pt.xxxyaoi-v1.6.85.jar",
-      "sha256": "1a41d24b66159d2d406c78fccb5c5082b73a61a9c20b5180a2df4acb5345c750"
+      "sha256": "6786490d515e6485828fd98fcefd52e1ceb94117160581e43db73bf622267eb4"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.yaoifanclub": {

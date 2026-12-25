@@ -37702,9 +37702,9 @@
         "name": "Monte Tai",
         "packageName": "eu.kanade.tachiyomi.extension.pt.montetai",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-pt.montetai-v1.6.70.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a5f6e37/tachiyomi-pt.montetai-v1.6.70.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/montetai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-pt.montetai-v1.6.70.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a5f6e37/tachiyomi-pt.montetai-v1.6.70.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106070",
@@ -38941,9 +38941,9 @@
         "name": "XXX Yaoi",
         "packageName": "eu.kanade.tachiyomi.extension.pt.xxxyaoi",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-pt.xxxyaoi-v1.6.85.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a5f6e37/tachiyomi-pt.xxxyaoi-v1.6.85.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/xxxyaoi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-pt.xxxyaoi-v1.6.85.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/a5f6e37/tachiyomi-pt.xxxyaoi-v1.6.85.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106085",
