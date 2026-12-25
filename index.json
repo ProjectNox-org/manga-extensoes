@@ -37009,6 +37009,27 @@
         ]
       },
       {
+        "name": "LerYaoi",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.leryaoi",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/d56c6ce/tachiyomi-pt.leryaoi-v1.6.61.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/leryaoi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/d56c6ce/tachiyomi-pt.leryaoi-v1.6.61.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106061",
+        "versionName": "1.6.61",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8451144961193473467",
+            "name": "LerYaoi",
+            "language": "pt-BR",
+            "homeUrl": "https://leryaoi.net"
+          }
+        ]
+      },
+      {
         "name": "Little Tyrant",
         "packageName": "eu.kanade.tachiyomi.extension.pt.littletyrant",
         "resources": {

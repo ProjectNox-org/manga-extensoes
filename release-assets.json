@@ -13809,6 +13809,16 @@
       "sha256": "026010966bded10c52c1974c84a6e3db4afc4d7341bb85ee4e27eddc8d5a21d4"
     }
   },
+  "eu.kanade.tachiyomi.extension.pt.leryaoi": {
+    "apk": {
+      "name": "tachiyomi-pt.leryaoi-v1.6.61.apk",
+      "sha256": "bbc3471c5c3eaebe5caf0fee1a9dd29bc835165d717d36def7ef577e7e3f340f"
+    },
+    "jar": {
+      "name": "tachiyomi-pt.leryaoi-v1.6.61.jar",
+      "sha256": "9c1698085285d97c839957a6452f7726a18055433ef9842b58a02331b7cd2b8d"
+    }
+  },
   "eu.kanade.tachiyomi.extension.pt.littletyrant": {
     "apk": {
       "name": "tachiyomi-pt.littletyrant-v1.6.78.apk",
