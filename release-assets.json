@@ -14371,12 +14371,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.manhastro": {
     "apk": {
-      "name": "tachiyomi-pt.manhastro-v1.6.60.apk",
-      "sha256": "1d352d155c5a951e10d5202efe25cd5f2962a1324c5796488e6b1ab65e81d307"
+      "name": "tachiyomi-pt.manhastro-v1.6.61.apk",
+      "sha256": "3334d849bcac379468d5e0924397af97c37e24ea3f8ad42d605c55d5bcbd4062"
     },
     "jar": {
-      "name": "tachiyomi-pt.manhastro-v1.6.60.jar",
-      "sha256": "fce40e9f53cca1b42e0b3983f5281cc74bd00c9341d37065a3deedbb2e8de0b8"
+      "name": "tachiyomi-pt.manhastro-v1.6.61.jar",
+      "sha256": "c89c60bcf5071fe6dd7bab6bb98d015b547341d65bd9e48a96d473728c810fb4"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.manhq": {

@@ -38234,13 +38234,13 @@
         "name": "Manhastro",
         "packageName": "eu.kanade.tachiyomi.extension.pt.manhastro",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/4f74f5f-2/tachiyomi-pt.manhastro-v1.6.60.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7725e69/tachiyomi-pt.manhastro-v1.6.61.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/manhastro/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-pt.manhastro-v1.6.60.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/7725e69/tachiyomi-pt.manhastro-v1.6.61.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106060",
-        "versionName": "1.6.60",
+        "versionCode": "106061",
+        "versionName": "1.6.61",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
