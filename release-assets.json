@@ -17541,32 +17541,32 @@
   },
   "eu.kanade.tachiyomi.extension.vi.luvevaland": {
     "apk": {
-      "name": "tachiyomi-vi.luvevaland-v1.6.7.apk",
-      "sha256": "5d012ec7d7ab193c4e1d088cf94fd46880b706c18d62b2b3dce3d25b903b53dc"
+      "name": "tachiyomi-vi.luvevaland-v1.6.8.apk",
+      "sha256": "41a56d4b5c614ae19d1a5a58ecd3d62a26b6d8d92bf002f3f1ebf0dea8ffa2b4"
     },
     "jar": {
-      "name": "tachiyomi-vi.luvevaland-v1.6.7.jar",
-      "sha256": "9c45a554df3eb5392c1ed0bd26fc606920e620cb6c7c292463fc5357d4d809f4"
+      "name": "tachiyomi-vi.luvevaland-v1.6.8.jar",
+      "sha256": "8d686e65cb3794897ddc17c2b516746cde25d0b16149c8741744f6581eebaa3a"
     }
   },
   "eu.kanade.tachiyomi.extension.vi.lxhentai": {
     "apk": {
-      "name": "tachiyomi-vi.lxhentai-v1.6.50.apk",
-      "sha256": "dd4bc9466ecbc829dd5b98ff5089d3c7dcaae8b08f994fa2eba394a525c026fd"
+      "name": "tachiyomi-vi.lxhentai-v1.6.51.apk",
+      "sha256": "d78fbb0859a9a0f11b15bfb1d1f36f87154d641ba3a938d50e44e4103fc6cb46"
     },
     "jar": {
-      "name": "tachiyomi-vi.lxhentai-v1.6.50.jar",
-      "sha256": "0f9ae95341e0a91c08c4dfd01a59412daa516cbfd8ae2ec06b5e623a9f893326"
+      "name": "tachiyomi-vi.lxhentai-v1.6.51.jar",
+      "sha256": "ef2543f9eab6823989920efa16e72c5e57d00f9592e6be78c8553389d777444d"
     }
   },
   "eu.kanade.tachiyomi.extension.vi.lxmangaorg": {
     "apk": {
-      "name": "tachiyomi-vi.lxmangaorg-v1.6.3.apk",
-      "sha256": "b8f218d0579b4ba4a5292b10c354c258440de3bfdd30a9e7fcdb490ddac62354"
+      "name": "tachiyomi-vi.lxmangaorg-v1.6.4.apk",
+      "sha256": "1ded975340eac27bab7fc4b7a3068f0ed3e058a1be843938f4afe8b0324ef66b"
     },
     "jar": {
-      "name": "tachiyomi-vi.lxmangaorg-v1.6.3.jar",
-      "sha256": "477db5cbc4ad5fc17d1f7d3464d9a9337e1b903951d4bc75ef47e79314359a07"
+      "name": "tachiyomi-vi.lxmangaorg-v1.6.4.jar",
+      "sha256": "19e5601b362b29e07598934962386930275a7cf174e39451ecc5d04f856fd363"
     }
   },
   "eu.kanade.tachiyomi.extension.vi.mangamori": {
@@ -17641,12 +17641,12 @@
   },
   "eu.kanade.tachiyomi.extension.vi.mimi": {
     "apk": {
-      "name": "tachiyomi-vi.mimi-v1.6.11.apk",
-      "sha256": "52a810fbec6c0c8cbc50ac21af09307fbd036747fdfc7a66df965670c531bbd8"
+      "name": "tachiyomi-vi.mimi-v1.6.12.apk",
+      "sha256": "87488612db4cb8f5cfa345a7c5a2c0ecd61be88a7c3d6671552f2c70f13d48f9"
     },
     "jar": {
-      "name": "tachiyomi-vi.mimi-v1.6.11.jar",
-      "sha256": "79ca7d4b9a11dcdd65daac831fc90398b46346a1a8029d13ae104380f5ef0bba"
+      "name": "tachiyomi-vi.mimi-v1.6.12.jar",
+      "sha256": "2d1c77bd1fc5e18f688bd236139ae0cc659e418ed5134af0e576d6d587b683be"
     }
   },
   "eu.kanade.tachiyomi.extension.vi.mimihentai": {
@@ -17751,12 +17751,12 @@
   },
   "eu.kanade.tachiyomi.extension.vi.nettruyenzz": {
     "apk": {
-      "name": "tachiyomi-vi.nettruyenzz-v1.6.2.apk",
-      "sha256": "354f2471c484b9fb1a0f12a830e867fb1c0ae6d62fdcb91529ebf56e0b40ff30"
+      "name": "tachiyomi-vi.nettruyenzz-v1.6.3.apk",
+      "sha256": "57b67980a0a8999b99ca8ca2acb1907e5333937f3d241e899f997a994c97cabc"
     },
     "jar": {
-      "name": "tachiyomi-vi.nettruyenzz-v1.6.2.jar",
-      "sha256": "51669f74d2bcbd75382edfdfed0d1ab62b1b93a2d386a358f9975054f4d39ecb"
+      "name": "tachiyomi-vi.nettruyenzz-v1.6.3.jar",
+      "sha256": "01714188d4a6c791396ef8a0d6c220e0f06dc110f0c0d7ca8033d481f311096c"
     }
   },
   "eu.kanade.tachiyomi.extension.vi.nhattruyen": {
@@ -17771,12 +17771,12 @@
   },
   "eu.kanade.tachiyomi.extension.vi.otakusic": {
     "apk": {
-      "name": "tachiyomi-vi.otakusic-v1.6.5.apk",
-      "sha256": "09e4ecc4ce8f93acaf26bf63457a449df6583be2b4d3623e013de8e5276be28c"
+      "name": "tachiyomi-vi.otakusic-v1.6.6.apk",
+      "sha256": "b92cd347a1d8ec4d4cf070dadf5f63f844068e186a119da7cd6a70d600d42fcf"
     },
     "jar": {
-      "name": "tachiyomi-vi.otakusic-v1.6.5.jar",
-      "sha256": "03ef6414bbe271e85a932412fd5f92d66887885fa2b55ca355cdbdb2839a85f7"
+      "name": "tachiyomi-vi.otakusic-v1.6.6.jar",
+      "sha256": "ffac764ad253615acbb3956594bbddb19e07020463b3c9e6461c3aa87004f63e"
     }
   },
   "eu.kanade.tachiyomi.extension.vi.panomic": {
