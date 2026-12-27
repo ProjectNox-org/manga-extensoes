@@ -14261,12 +14261,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.mediocretoons": {
     "apk": {
-      "name": "tachiyomi-pt.mediocretoons-v1.6.6.apk",
-      "sha256": "2f070bc36d2eff2e73588531fd81218c03c5807487c3f47bb12b4319f7fc068e"
+      "name": "tachiyomi-pt.mediocretoons-v1.6.7.apk",
+      "sha256": "44ef0737cf8e8f3bef30186bec152ba7cef7f98b9cabcc32eeccc8fbcfd0b036"
     },
     "jar": {
-      "name": "tachiyomi-pt.mediocretoons-v1.6.6.jar",
-      "sha256": "95e974fa8a9a868d515de0ad2bf45e0b672226320f7b73205be308c24d052370"
+      "name": "tachiyomi-pt.mediocretoons-v1.6.7.jar",
+      "sha256": "3093c9e20177a951b31f88d8c0e508386342e99f7898ee3bf1d98c1533667bcb"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.megahentai": {
