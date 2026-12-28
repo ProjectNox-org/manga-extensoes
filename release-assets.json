@@ -14961,12 +14961,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.tomato": {
     "apk": {
-      "name": "tachiyomi-pt.tomato-v1.6.2.apk",
-      "sha256": "d5d0f9c826ba99c58db38ada57e3d92f71d2b8e0ab4ad9484cc06b140de099b4"
+      "name": "tachiyomi-pt.tomato-v1.6.3.apk",
+      "sha256": "b37303648aae92756293f2c73864d3aa334ce26147437af6762a0eced528223f"
     },
     "jar": {
-      "name": "tachiyomi-pt.tomato-v1.6.2.jar",
-      "sha256": "17e7c7b3e7f7b76a4eb241dabc4260b90e17946ccacf114f52076f9aa7e521b6"
+      "name": "tachiyomi-pt.tomato-v1.6.3.jar",
+      "sha256": "47a6561f9bf8a39ea81bae885f0a4fcc11686dabdaaefb4e098ad37719ddc2d7"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.toonbr": {
