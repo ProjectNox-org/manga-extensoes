@@ -1948,6 +1948,27 @@
         ]
       },
       {
+        "name": "EroMe",
+        "packageName": "eu.kanade.tachiyomi.extension.all.erome",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/8ca236a/tachiyomi-all.erome-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/all/erome/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/8ca236a/tachiyomi-all.erome-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1223418322514738555",
+            "name": "EroMe",
+            "language": "all",
+            "homeUrl": "https://www.erome.com"
+          }
+        ]
+      },
+      {
         "name": "Everia.club",
         "packageName": "eu.kanade.tachiyomi.extension.all.everiaclub",
         "resources": {

@@ -389,6 +389,16 @@
       "sha256": "6a3b25f0ffdb4dd64e84b53ead638e5c5d8c7a8e41673d749bda7f84fea29931"
     }
   },
+  "eu.kanade.tachiyomi.extension.all.erome": {
+    "apk": {
+      "name": "tachiyomi-all.erome-v1.6.1.apk",
+      "sha256": "542158e9cef086dbd08ea5efe486c7cbec0d53222e587e83f22dd01272a5b689"
+    },
+    "jar": {
+      "name": "tachiyomi-all.erome-v1.6.1.jar",
+      "sha256": "87de3f45c391a759cfa9e7d72604a26b5a6e864131fd7e373fb15fda346098ec"
+    }
+  },
   "eu.kanade.tachiyomi.extension.all.everiaclub": {
     "apk": {
       "name": "tachiyomi-all.everiaclub-v1.6.2.apk",
