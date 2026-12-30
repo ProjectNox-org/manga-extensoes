@@ -14131,12 +14131,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.kuromangas": {
     "apk": {
-      "name": "tachiyomi-pt.kuromangas-v1.6.23.apk",
-      "sha256": "38f107bf4e1be4fd9f76fac951e78ae30c85a5850d32d1cbbcd04ea5424c019f"
+      "name": "tachiyomi-pt.kuromangas-v1.6.24.apk",
+      "sha256": "ad35c3e7719b78dbad9ca2ee4389146b109d1c0bea53645b09dd481a48b7e87a"
     },
     "jar": {
-      "name": "tachiyomi-pt.kuromangas-v1.6.23.jar",
-      "sha256": "7fdce7627149ebb888ce6809a379345e60242b71332ef5844ef623bd8e855a4a"
+      "name": "tachiyomi-pt.kuromangas-v1.6.24.jar",
+      "sha256": "81536d77d08282f1e25f042b8bf9e970b384e758eddde94ed2d0a261cb0d6f14"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.lapkzone": {
