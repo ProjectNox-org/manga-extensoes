@@ -36560,9 +36560,9 @@
         "name": "AscenderScan",
         "packageName": "eu.kanade.tachiyomi.extension.pt.ascenderscan",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-pt.ascenderscan-v1.6.1.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/887005b/tachiyomi-pt.ascenderscan-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/ascenderscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-pt.ascenderscan-v1.6.1.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/887005b/tachiyomi-pt.ascenderscan-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -38492,9 +38492,9 @@
         "name": "Mighty Scan",
         "packageName": "eu.kanade.tachiyomi.extension.pt.mightyscan",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-pt.mightyscan-v1.6.1.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/887005b/tachiyomi-pt.mightyscan-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/mightyscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-pt.mightyscan-v1.6.1.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/887005b/tachiyomi-pt.mightyscan-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -47252,9 +47252,9 @@
         "name": "Ikmmh",
         "packageName": "eu.kanade.tachiyomi.extension.zh.ikmmh",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-zh.ikmmh-v1.6.5.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/887005b/tachiyomi-zh.ikmmh-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/zh/ikmmh/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-zh.ikmmh-v1.6.5.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/887005b/tachiyomi-zh.ikmmh-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
