@@ -14229,6 +14229,16 @@
       "sha256": "b643b628a8049e51d82af545aad7c0d74d9c10aea56fd76e1e5610dbdf7c173d"
     }
   },
+  "eu.kanade.tachiyomi.extension.pt.lermangas": {
+    "apk": {
+      "name": "tachiyomi-pt.lermangas-v1.6.1.apk",
+      "sha256": "87de4b334901df029ab234a63c4058402e7023c09c5c12a19aeda8f16e0f8594"
+    },
+    "jar": {
+      "name": "tachiyomi-pt.lermangas-v1.6.1.jar",
+      "sha256": "79ea64b3d54199d6f6f7e161c34cf74a349d61452bf2619794f4f789a9ceac1b"
+    }
+  },
   "eu.kanade.tachiyomi.extension.pt.leryaoi": {
     "apk": {
       "name": "tachiyomi-pt.leryaoi-v1.6.61.apk",

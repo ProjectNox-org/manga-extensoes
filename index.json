@@ -37985,6 +37985,27 @@
         ]
       },
       {
+        "name": "Ler Mang\u00e1",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.lermangas",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/689599f/tachiyomi-pt.lermangas-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/pt/lermangas/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/689599f/tachiyomi-pt.lermangas-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8835611358722000524",
+            "name": "Ler Mang\u00e1",
+            "language": "pt-BR",
+            "homeUrl": "https://lermangas.net"
+          }
+        ]
+      },
+      {
         "name": "LerYaoi",
         "packageName": "eu.kanade.tachiyomi.extension.pt.leryaoi",
         "resources": {
