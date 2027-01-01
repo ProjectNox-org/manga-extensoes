@@ -8601,12 +8601,12 @@
   },
   "eu.kanade.tachiyomi.extension.es.kumanga": {
     "apk": {
-      "name": "tachiyomi-es.kumanga-v1.6.12.apk",
-      "sha256": "24cd2dc46be9f2c7782cb7f9560b45639129839b5f7c4a240a48d4a2da3e7a69"
+      "name": "tachiyomi-es.kumanga-v1.6.13.apk",
+      "sha256": "d14a213dd938716135993fd94e2d11fc54c2f85e293999b93aa325af9454f176"
     },
     "jar": {
-      "name": "tachiyomi-es.kumanga-v1.6.12.jar",
-      "sha256": "03464a97d4922b0b1a9a05da581dc11557d8689118a1ff2de89b7d8e74aca259"
+      "name": "tachiyomi-es.kumanga-v1.6.13.jar",
+      "sha256": "63fc7c6033e6492df179cd40108205f2868561f00c47ec6c2734db7ef4a23eab"
     }
   },
   "eu.kanade.tachiyomi.extension.es.lectorasteria": {
