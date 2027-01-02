@@ -3271,12 +3271,12 @@
   },
   "eu.kanade.tachiyomi.extension.en.batcave": {
     "apk": {
-      "name": "tachiyomi-en.batcave-v1.6.21.apk",
-      "sha256": "6511dbaf5f82a1d7eaaebc2dbbe1022657a7f406d878dd7704e295a45be950da"
+      "name": "tachiyomi-en.batcave-v1.6.22.apk",
+      "sha256": "62de1068df8482d0e4aa9f6f4e2bedb85e3e6a9b3af7a9909b6b819930c16c37"
     },
     "jar": {
-      "name": "tachiyomi-en.batcave-v1.6.21.jar",
-      "sha256": "ee4aa0ca0d79880520d969199a237f204868b7b33e6ac416234c16980e5a773b"
+      "name": "tachiyomi-en.batcave-v1.6.22.jar",
+      "sha256": "65eabbbb79090f112bc25e2a7d692a3a1d00c74552e96df5d845f76ff2a31409"
     }
   },
   "eu.kanade.tachiyomi.extension.en.battleinfivesecondsaftermeeting": {
