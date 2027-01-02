@@ -15373,6 +15373,27 @@
         ]
       },
       {
+        "name": "GetComics",
+        "packageName": "eu.kanade.tachiyomi.extension.en.getcomics",
+        "resources": {
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-en.getcomics-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/en/getcomics/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-en.getcomics-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2556820608867954139",
+            "name": "GetComics",
+            "language": "en",
+            "homeUrl": "https://getcomics.org"
+          }
+        ]
+      },
+      {
         "name": "GingeRTooN",
         "packageName": "eu.kanade.tachiyomi.extension.en.gingertoon",
         "resources": {
@@ -23321,13 +23342,13 @@
         "name": "Temple Scan",
         "packageName": "eu.kanade.tachiyomi.extension.en.templescan",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/ce5425c/tachiyomi-en.templescan-v1.6.76.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-en.templescan-v1.6.77.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/en/templescan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/ce5425c/tachiyomi-en.templescan-v1.6.76.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-en.templescan-v1.6.77.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106076",
-        "versionName": "1.6.76",
+        "versionCode": "106077",
+        "versionName": "1.6.77",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -25166,13 +25187,13 @@
         "name": "Catharsis World",
         "packageName": "eu.kanade.tachiyomi.extension.es.catharsisworld",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/ce5425c/tachiyomi-es.catharsisworld-v1.6.19.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-es.catharsisworld-v1.6.20.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/es/catharsisworld/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/ce5425c/tachiyomi-es.catharsisworld-v1.6.19.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-es.catharsisworld-v1.6.20.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106019",
-        "versionName": "1.6.19",
+        "versionCode": "106020",
+        "versionName": "1.6.20",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -26327,13 +26348,13 @@
         "name": "Nanase Project",
         "packageName": "eu.kanade.tachiyomi.extension.es.lmtoonline",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/30d1b1b-1/tachiyomi-es.lmtoonline-v1.6.7.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-es.lmtoonline-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/es/lmtoonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/30d1b1b-1/tachiyomi-es.lmtoonline-v1.6.7.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-es.lmtoonline-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -45123,13 +45144,13 @@
         "name": "LXManga",
         "packageName": "eu.kanade.tachiyomi.extension.vi.lxhentai",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1923443/tachiyomi-vi.lxhentai-v1.6.52.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-vi.lxhentai-v1.6.53.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/vi/lxhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1923443/tachiyomi-vi.lxhentai-v1.6.52.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-vi.lxhentai-v1.6.53.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106052",
-        "versionName": "1.6.52",
+        "versionCode": "106053",
+        "versionName": "1.6.53",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -46745,13 +46766,13 @@
         "name": "BookWalker Taiwan",
         "packageName": "eu.kanade.tachiyomi.extension.zh.bookwalkertw",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/30d1b1b-2/tachiyomi-zh.bookwalkertw-v1.6.3.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-zh.bookwalkertw-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/zh/bookwalkertw/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/30d1b1b-2/tachiyomi-zh.bookwalkertw-v1.6.3.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-zh.bookwalkertw-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -46838,13 +46859,13 @@
         "name": "Comicabc",
         "packageName": "eu.kanade.tachiyomi.extension.zh.comicabc",
         "resources": {
-          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/30d1b1b-2/tachiyomi-zh.comicabc-v1.6.3.apk",
+          "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-zh.comicabc-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/ProjectNox-org/manga-fonte-extensoes@main/src/zh/comicabc/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/1519f33-2/tachiyomi-zh.comicabc-v1.6.3.jar"
+          "jarUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/c58f795/tachiyomi-zh.comicabc-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
